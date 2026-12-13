@@ -1,9 +1,0 @@
-{
-  "name": "Fietsen",
-  "short_name": "Fietsen",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#f4f1ea",
-  "theme_color": "#2e6b3a",
-  "icons": [{ "src": "icoon.png", "sizes": "512x512", "type": "image/png" }]
-}
