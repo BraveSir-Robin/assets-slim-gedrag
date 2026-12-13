@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fietsen</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fietsen">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" href="icoon.png">
+<link rel="icon" href="icoon.png">
+<link rel="manifest" href="manifest.json">
+<style>
+  :root { --groen: #2e6b3a; --tekst: #1d1d1d; --achter: #f4f1ea; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--achter); color: var(--tekst);
+    font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  header { padding: calc(24px + env(safe-area-inset-top)) 32px 8px; }
+  h1 { font-size: 44px; margin: 0; }
+  header p { font-size: 24px; margin: 8px 0 0; color: #555; }
+  h2 { font-size: 30px; margin: 32px 32px 12px; color: var(--groen); }
+  .tegels { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px; padding: 0 32px; }
+  .tegel { border: 0; padding: 0; text-align: left; background: #fff; border-radius: 18px;
+    overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.15); cursor: pointer; font: inherit; color: inherit;
+    display: flex; flex-direction: column; justify-content: flex-start; }
+  .tegel:active { transform: scale(.98); }
+  .tegel img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: #ccc; }
+  .tegel .naam { font-size: 26px; font-weight: 700; padding: 14px 16px 2px; }
+  .tegel .zin { font-size: 19px; color: #555; padding: 0 16px 16px; }
+  footer { height: 60px; }
+
+  #speler { position: fixed; inset: 0; background: #000; display: none; flex-direction: column; z-index: 10; }
+  #speler.open { display: flex; }
+  #speler .balk { display: flex; align-items: center; gap: 16px;
+    padding: calc(10px + env(safe-area-inset-top)) 16px 10px; }
+  #terug { font-size: 28px; font-weight: 700; padding: 14px 30px; border-radius: 14px; border: 0;
+    background: #fff; color: #000; }
+  #titel { color: #fff; font-size: 26px; flex: 1; }
+  #youtube { font-size: 18px; color: #bbb; }
+  #scherm { flex: 1; position: relative; }
+  #scherm iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🚲 Waar gaan we vandaag fietsen?</h1>
+  <p>Tik op een plaatje om te beginnen.</p>
+</header>
+<main id="lijst"></main>
+<footer></footer>
+
+<div id="speler" role="dialog" aria-label="Filmpje">
+  <div class="balk">
+    <button id="terug">◀ Terug</button>
+    <div id="titel"></div>
+    <a id="youtube" target="_blank" rel="noopener">Werkt het niet? Open in YouTube</a>
+  </div>
+  <div id="scherm"></div>
+</div>
+
+<script src="routes.js"></script>
+<script>
+  function videoId(link) {
+    const m = link.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/);
+    return m ? m[1] : null;
+  }
+
+  const lijst = document.getElementById("lijst");
+  for (const groep of ROUTES) {
+    const h = document.createElement("h2");
+    h.textContent = groep.groep;
+    const tegels = document.createElement("div");
+    tegels.className = "tegels";
+    for (const rit of groep.ritten) {
+      const id = videoId(rit.link);
+      if (!id) continue;
+      const b = document.createElement("button");
+      b.className = "tegel";
+      b.innerHTML = `<img loading="lazy" alt=""><div class="naam"></div><div class="zin"></div>`;
+      b.querySelector("img").src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+      b.querySelector(".naam").textContent = rit.naam;
+      b.querySelector(".zin").textContent = rit.zin || "";
+      b.addEventListener("click", () => start(rit, id));
+      tegels.appendChild(b);
+    }
+    lijst.append(h, tegels);
+  }
+
+  const speler = document.getElementById("speler");
+  const scherm = document.getElementById("scherm");
+  let wakeLock = null;
+
+  async function start(rit, id) {
+    document.getElementById("titel").textContent = rit.naam;
+    document.getElementById("youtube").href = `https://www.youtube.com/watch?v=${id}`;
+    scherm.innerHTML = `<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen
+      src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0&modestbranding=1"></iframe>`;
+    speler.classList.add("open");
+    history.pushState({ speler: true }, "");
+    try { wakeLock = await navigator.wakeLock?.request("screen"); } catch (e) {}
+  }
+
+  function stop() {
+    scherm.innerHTML = "";
+    speler.classList.remove("open");
+    wakeLock?.release?.(); wakeLock = null;
+  }
+
+  document.getElementById("terug").addEventListener("click", () => history.back());
+  window.addEventListener("popstate", stop);
+</script>
+</body>
+</html>
