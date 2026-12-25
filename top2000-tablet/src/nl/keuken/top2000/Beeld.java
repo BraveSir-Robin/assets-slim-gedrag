@@ -11,11 +11,11 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-/** Draws the widget for a room of w x h dp. */
+/** Draws the widget for a room of w x h dp. door: how see-through the ground is, 0 to 100. */
 final class Beeld {
-    static RemoteViews maak(Context c, List<Lijst.Nummer> lijst, Lijst.Live live, long nu, int w, int h) {
+    static RemoteViews maak(Context c, List<Lijst.Nummer> lijst, Lijst.Live live, long nu, int w, int h, int door) {
         boolean eve = nu >= Lijst.OUDJAAR;
-        if (nu < Lijst.START || nu >= Lijst.EINDE) return bericht(c, nu, eve, w, h);
+        if (nu < Lijst.START || nu >= Lijst.EINDE) return bericht(c, nu, eve, w, h, door);
 
         List<Lijst.Nummer> nummers = Lijst.vanaf(lijst, live, nu);
         Lijst.Nummer op = nummers.get(0);
@@ -24,7 +24,7 @@ final class Beeld {
         float s = klein ? grens(Math.min(w / 200f, h / 165f), 0.62f, 1.3f) : naast ? grens(Math.min(w / 560f, h / 270f), 0.7f, 2.2f) : smal ? grens(Math.min(w / 190f, h / 380f), 0.75f, 1.5f) : grens(Math.min(w / 370f, h / 400f), 0.8f, 2.2f);
 
         RemoteViews v = new RemoteViews(c.getPackageName(), klein ? R.layout.klein : naast ? R.layout.naast : smal ? R.layout.smal : R.layout.breed);
-        basis(c, v, eve, s, klein && h < 130 ? 10 : 16);
+        basis(c, v, eve, s, klein && h < 130 ? 10 : 16, door);
         v.setTextViewText(R.id.kop, w < 260 ? (Lijst.zeker(op, live, nu) ? "Nu" : "Rond nu") : Lijst.zeker(op, live, nu) ? "Top 2000, nu" : "Top 2000, rond nu");
         tekst(v, R.id.nummer, String.valueOf(op.plek), (klein && h < 130 ? 32 : smal || klein ? 40 : 54) * s);
         tekst(v, R.id.titel, op.titel, 19 * s);
@@ -44,7 +44,8 @@ final class Beeld {
 
         float vol = h - 32, held = naast ? 0 : Math.max(32, 16 * s * 1.2f) + (smal ? 48 * s + 70 * s : 76 * s) + (weg ? 21 + 17 * s : 0) + 10;
         int rijen = Math.max(1, Math.min(12, (int) ((vol - held - 8) / ((smal ? 62 : 47) * s))));
-        v.setInt(R.id.lijst, "setBackgroundResource", eve ? R.drawable.eve_vak : R.drawable.kerst_vak);
+        v.setImageViewResource(R.id.vak, eve ? R.drawable.eve_vak : R.drawable.kerst_vak);
+        v.setInt(R.id.vak, "setImageAlpha", 255 - door * 255 * 7 / 1000);   // the list stays a little more solid, so that it reads on a busy photo
         v.removeAllViews(R.id.lijst);
         SimpleDateFormat klok = new SimpleDateFormat("HH:mm", Locale.US);
         for (int i = 1; i <= rijen && i < nummers.size(); i++) {
@@ -67,18 +68,19 @@ final class Beeld {
         return v;
     }
 
-    private static RemoteViews bericht(Context c, long nu, boolean eve, int w, int h) {
+    private static RemoteViews bericht(Context c, long nu, boolean eve, int w, int h, int door) {
         float s = grens(Math.min(w / 300f, h / 220f), 0.6f, 2.4f);
         RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.bericht);
-        basis(c, v, eve, s, 16);
+        basis(c, v, eve, s, 16, door);
         v.setTextViewText(R.id.kop, "Top 2000");
         tekst(v, R.id.titel, nu < Lijst.START ? "Start 25 december" : nu < Lijst.EINDE + 14 * 1440 * Lijst.MIN ? "Gelukkig nieuwjaar!" : "Tot december", 28 * s);
         v.setImageViewResource(R.id.kunst, eve ? R.drawable.vuurwerk : R.drawable.boom);
         return v;
     }
 
-    private static void basis(Context c, RemoteViews v, boolean eve, float s, int rand) {
-        v.setInt(R.id.alles, "setBackgroundResource", eve ? R.drawable.eve_grond : R.drawable.kerst_grond);
+    private static void basis(Context c, RemoteViews v, boolean eve, float s, int rand, int door) {
+        v.setImageViewResource(R.id.grond, eve ? R.drawable.eve_grond : R.drawable.kerst_grond);
+        v.setInt(R.id.grond, "setImageAlpha", 255 - door * 255 / 100);
         int p = Math.round(rand * c.getResources().getDisplayMetrics().density);
         v.setViewPadding(R.id.alles, p, p, p, p);
         v.setTextViewTextSize(R.id.kop, TypedValue.COMPLEX_UNIT_DIP, 16 * s);

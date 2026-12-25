@@ -51,7 +51,9 @@ public class Widget extends AppWidgetProvider {
         if (nu < Lijst.START) straks = Math.min(Lijst.START, nu + 1440 * Lijst.MIN);
         else if (nu < Lijst.EINDE) straks = Math.min(Lijst.EINDE, (nu / Lijst.MIN + 1) * Lijst.MIN);
         else straks = nu + 1440 * Lijst.MIN;
-        if (nu < Lijst.EINDE) wekker(c).setExact(AlarmManager.RTC, straks, tik(c)); else wekker(c).set(AlarmManager.RTC, straks, tik(c));
+        try { if (nu < Lijst.EINDE) { wekker(c).setExact(AlarmManager.RTC, straks, tik(c)); return; } }
+        catch (SecurityException e) { Log.w("Top2000", "geen exacte wekker: " + e); }
+        wekker(c).set(AlarmManager.RTC, straks, tik(c));
     }
 
     private static void haal(Context c) throws Exception {
@@ -77,6 +79,9 @@ public class Widget extends AppWidgetProvider {
 
     private static SharedPreferences la(Context c) { return c.getSharedPreferences("live", Context.MODE_PRIVATE); }
 
+    static int door(Context c) { return c.getSharedPreferences("stand", Context.MODE_PRIVATE).getInt("door", 0); }
+    static void zetDoor(Context c, int door) { c.getSharedPreferences("stand", Context.MODE_PRIVATE).edit().putInt("door", door).apply(); teken(c); }
+
     static synchronized void teken(Context c) {
         try {
             if (lijst == null) lijst = Lijst.lees(new String(alles(c.getResources().openRawResource(R.raw.lijst)), "UTF-8"));
@@ -85,12 +90,13 @@ public class Widget extends AppWidgetProvider {
         Lijst.Live live = new Lijst.Live(l.getInt("plek", 0), l.getLong("begin", 0), l.getLong("eind", 0));
         AppWidgetManager m = AppWidgetManager.getInstance(c);
         long nu = System.currentTimeMillis();
+        int door = door(c);
         for (int id : ids(c)) {
             Bundle o = m.getAppWidgetOptions(id);
             // Launchers give the room upright as min width x max height, on its side as max width x min height.
             int minW = maat(o, AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 250), maxW = maat(o, AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, minW);
             int minH = maat(o, AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, 180), maxH = maat(o, AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, minH);
-            m.updateAppWidget(id, new RemoteViews(Beeld.maak(c, lijst, live, nu, maxW, minH), Beeld.maak(c, lijst, live, nu, minW, maxH)));
+            m.updateAppWidget(id, new RemoteViews(Beeld.maak(c, lijst, live, nu, maxW, minH, door), Beeld.maak(c, lijst, live, nu, minW, maxH, door)));
         }
     }
 

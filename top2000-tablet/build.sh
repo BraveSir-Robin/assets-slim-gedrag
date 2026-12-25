@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 JAR=${ANDROID_JAR:-/usr/lib/android-sdk/platforms/android-23/android.jar}
 B=$(mktemp -d); trap 'rm -rf "$B"' EXIT
 mkdir -p "$B/gen" "$B/cls"
-aapt package -f -m -J "$B/gen" -M AndroidManifest.xml -S res -I "$FRAMEWORK" -F "$B/a.apk"
+aapt package -0 arsc -f -m -J "$B/gen" -M AndroidManifest.xml -S res -I "$FRAMEWORK" -F "$B/a.apk"
 javac -nowarn -source 8 -target 8 -bootclasspath "$JAR" -encoding UTF-8 -d "$B/cls" $(find src "$B/gen" -name '*.java')
 dalvik-exchange --dex --min-sdk-version=24 --output="$B/classes.dex" "$B/cls"
 (cd "$B" && aapt add a.apk classes.dex >/dev/null)

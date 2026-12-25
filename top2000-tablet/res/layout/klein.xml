@@ -1,18 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:id="@+id/alles" android:padding="16dp" >
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+<ImageView android:id="@+id/grond" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no"/>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:id="@+id/alles" android:padding="16dp" >
 <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" >
-<TextView android:id="@+id/kop" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#F2FFFFFF" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" android:layout_weight="1" />
+<TextView android:shadowColor="#73000000" android:shadowDx="0" android:shadowDy="1" android:shadowRadius="3" android:id="@+id/kop" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#F2FFFFFF" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" android:layout_weight="1" />
 <ImageView android:id="@+id/ververs" android:layout_width="40dp" android:layout_height="32dp" android:padding="4dp" android:scaleType="fitEnd" android:src="@drawable/ververs" android:contentDescription="Vernieuwen"/>
 </LinearLayout>
 <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" >
-<TextView android:id="@+id/nummer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#F6D37A" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" android:textStyle="bold" />
+<TextView android:shadowColor="#73000000" android:shadowDx="0" android:shadowDy="1" android:shadowRadius="3" android:id="@+id/nummer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#F6D37A" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" android:textStyle="bold" />
 <FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
 <FrameLayout android:id="@+id/kunst_vak" android:layout_width="wrap_content" android:layout_height="wrap_content">
 <ImageView android:id="@+id/kunst" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:importantForAccessibility="no"/>
 </FrameLayout>
 </LinearLayout>
-<TextView android:id="@+id/titel" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="2" android:textStyle="bold" />
-<TextView android:id="@+id/artiest" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#F2FFFFFF" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" android:paddingTop="3dp" />
+<TextView android:shadowColor="#73000000" android:shadowDx="0" android:shadowDy="1" android:shadowRadius="3" android:id="@+id/titel" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="2" android:textStyle="bold" />
+<TextView android:shadowColor="#73000000" android:shadowDx="0" android:shadowDy="1" android:shadowRadius="3" android:id="@+id/artiest" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#F2FFFFFF" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" android:paddingTop="3dp" />
 <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
-<TextView android:id="@+id/straks" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#F6D37A" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" />
+<TextView android:shadowColor="#73000000" android:shadowDx="0" android:shadowDy="1" android:shadowRadius="3" android:id="@+id/straks" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#F6D37A" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" />
 </LinearLayout>
+</FrameLayout>

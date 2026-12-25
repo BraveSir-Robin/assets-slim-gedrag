@@ -7,6 +7,8 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.app.PendingIntent;
 import android.view.View;
+import android.widget.SeekBar;
+import android.widget.TextView;
 import android.widget.Toast;
 
 /** One screen with a button that puts the widget on the home screen. */
@@ -22,7 +24,17 @@ public class Start extends Activity {
             } catch (Exception e) { gelukt = false; }
             if (!gelukt) Toast.makeText(Start.this, "Dit startscherm kan dat niet zelf. Volg de uitleg hieronder.", Toast.LENGTH_LONG).show();
         } });
+        SeekBar schuif = (SeekBar) findViewById(R.id.schuif);   // steps of 5%
+        schuif.setProgress(Widget.door(this) / 5);
+        toon(Widget.door(this));
+        schuif.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
+            @Override public void onProgressChanged(SeekBar s, int p, boolean zelf) { toon(p * 5); if (zelf) Widget.zetDoor(Start.this, p * 5); }
+            @Override public void onStartTrackingTouch(SeekBar s) { }
+            @Override public void onStopTrackingTouch(SeekBar s) { }
+        });
     }
+
+    private void toon(int door) { ((TextView) findViewById(R.id.stand)).setText("Achtergrond: " + (door == 0 ? "dicht" : door == 100 ? "helemaal doorzichtig" : door + "% doorzichtig")); }
 
     @Override protected void onResume() {
         super.onResume();
