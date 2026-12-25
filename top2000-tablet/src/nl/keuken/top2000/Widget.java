@@ -23,6 +23,7 @@ public class Widget extends AppWidgetProvider {
     static final String TIK = "nl.keuken.top2000.TIK", VERVERS = "nl.keuken.top2000.VERVERS";
     private static final String BRON = "https://www.nporadio2.nl/api/tracks";
     private static List<Lijst.Nummer> lijst;
+    private static String getoond = "";
 
     @Override public void onReceive(final Context c, Intent in) {
         String wat = in.getAction();
@@ -82,12 +83,18 @@ public class Widget extends AppWidgetProvider {
     static int door(Context c) { return c.getSharedPreferences("stand", Context.MODE_PRIVATE).getInt("door", 0); }
     static void zetDoor(Context c, int door) { c.getSharedPreferences("stand", Context.MODE_PRIVATE).edit().putInt("door", door).apply(); teken(c); }
 
-    static synchronized void teken(Context c) {
+    static synchronized List<Lijst.Nummer> lijst(Context c) {
         try {
             if (lijst == null) lijst = Lijst.lees(new String(alles(c.getResources().openRawResource(R.raw.lijst)), "UTF-8"));
+            return lijst;
         } catch (IOException e) { throw new IllegalStateException(e); }
-        SharedPreferences l = la(c);
-        Lijst.Live live = new Lijst.Live(l.getInt("plek", 0), l.getLong("begin", 0), l.getLong("eind", 0));
+    }
+
+    static Lijst.Live live(Context c) { SharedPreferences l = la(c); return new Lijst.Live(l.getInt("plek", 0), l.getLong("begin", 0), l.getLong("eind", 0)); }
+
+    static synchronized void teken(Context c) {
+        List<Lijst.Nummer> lijst = lijst(c);
+        Lijst.Live live = live(c);
         AppWidgetManager m = AppWidgetManager.getInstance(c);
         long nu = System.currentTimeMillis();
         int door = door(c);
@@ -96,7 +103,13 @@ public class Widget extends AppWidgetProvider {
             // Launchers give the room upright as min width x max height, on its side as max width x min height.
             int minW = maat(o, AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 250), maxW = maat(o, AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, minW);
             int minH = maat(o, AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, 180), maxH = maat(o, AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, minH);
-            m.updateAppWidget(id, new RemoteViews(Beeld.maak(c, lijst, live, nu, maxW, minH, door), Beeld.maak(c, lijst, live, nu, minW, maxH, door)));
+            m.updateAppWidget(id, new RemoteViews(Beeld.maak(c, lijst, live, nu, maxW, minH, door, id), Beeld.maak(c, lijst, live, nu, minW, maxH, door, id)));
+        }
+        // The rows only when something in them moved, so that the list stays put under a finger.
+        if (nu >= Lijst.START && nu < Lijst.EINDE) {
+            List<Lijst.Nummer> rest = Lijst.vanaf(lijst, live, nu);
+            String stand = rest.get(0).plek + "/" + (rest.size() > 1 ? rest.get(1).op / Lijst.MIN : 0) + "/" + ids(c).length;
+            if (!stand.equals(getoond)) { getoond = stand; m.notifyAppWidgetViewDataChanged(ids(c), R.id.lijst); }
         }
     }
 

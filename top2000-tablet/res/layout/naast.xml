@@ -24,8 +24,7 @@
 </LinearLayout>
 <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="58">
 <ImageView android:id="@+id/vak" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:importantForAccessibility="no"/>
-<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:id="@+id/lijst" android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="4dp" android:paddingBottom="4dp" >
-</LinearLayout>
+<ListView android:layout_width="match_parent" android:layout_height="match_parent" android:id="@+id/lijst" android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="4dp" android:paddingBottom="4dp"  android:clipToPadding="true" android:divider="@null" android:dividerHeight="0dp" android:listSelector="@android:color/transparent" android:cacheColorHint="@android:color/transparent" android:fastScrollEnabled="true" android:scrollbars="none" android:scrollbarStyle="outsideOverlay"/>
 </FrameLayout>
 </LinearLayout>
 </FrameLayout>
