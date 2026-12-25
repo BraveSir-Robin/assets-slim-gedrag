@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/kerst">
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="32dp" >
+<ImageView android:layout_width="96dp" android:layout_height="96dp" android:src="@drawable/boom" android:importantForAccessibility="no"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="#FFFFFF" android:textSize="32sp" android:textStyle="bold" android:text="Top 2000 Nu"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="#FFFFFF" android:textSize="18sp" android:text="Zet de widget op je startscherm. Hij houdt zichzelf elke minuut bij zolang het scherm aan is."/>
+<Button android:id="@+id/plaats" android:layout_width="wrap_content" android:layout_height="56dp" android:layout_marginTop="24dp" android:paddingStart="24dp" android:paddingEnd="24dp" android:background="@drawable/knop" android:textAllCaps="false" android:textColor="#4A1119" android:textSize="18sp" android:text="Zet op startscherm"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="#FFFFFF" android:textSize="16sp" android:text="Lukt dat niet? Houd een lege plek op het startscherm ingedrukt, kies Widgets en sleep Top 2000 Nu naar het scherm. Houd de widget daarna ingedrukt om hem groter te maken."/>
+</LinearLayout>
+</ScrollView>

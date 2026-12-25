@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An old Android misses newer certificate roots, so Mozilla's list goes along. For this site only. -->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">www.nporadio2.nl</domain>
+        <trust-anchors><certificates src="system" /><certificates src="@raw/wortels" /></trust-anchors>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,2000 @@
+2000	Touch Me	The Doors	1798153320
+1999	Nathalie	Gilbert Bécaud	1798153528
+1998	The Devil's Son	Danny Vera	1798153786
+1997	True	Spandau Ballet	1798154017
+1996	Sausolito Summernight	Diesel	1798154360
+1995	Blackstar	David Bowie	1798154611
+1994	Last Dance	Donna Summer	1798155226
+1993	Pumped Up Kicks	Foster The People	1798155439
+1992	Zombie	YUNGBLUD	1798155674
+1991	Racing In The Street	Bruce Springsteen	1798155938
+1990	Addicted To You	Avicii	1798156367
+1989	You've Got A Friend	James Taylor	1798156529
+1988	You Don't Fool Me	Queen	1798156920
+1987	Counting Stars	OneRepublic	1798157164
+1986	The Bitch Is Back	Elton John	1798157428
+1985	Out In The Fields	Gary Moore & Phil Lynott	1798157656
+1984	Honesty	Billy Joel	1798157923
+1983	Passie	Clouseau	1798158156
+1982	Don't Think Twice It's All Right	Bob Dylan	1798158394
+1981	Kokomo	The Beach Boys	1798158624
+1980	We Pray	Coldplay, Little Simz, Burna Boy, Elyanna, TINI	1798158850
+1979	Love On The Brain	Rihanna	1798159075
+1978	Blue Suede Shoes	Elvis Presley	1798159307
+1977	San Francisco (Be Sure To Wear Flowers In Your Hair)	Scott McKenzie	1798159435
+1976	Little Green Bag	George Baker Selection	1798159618
+1975	Guitar Man	Elvis Presley	1798159825
+1974	Faded	Alan Walker	1798159972
+1973	Sk8er Boi	Avril Lavigne	1798160196
+1972	Love Her Madly	The Doors	1798160520
+1971	Return To Sender	Elvis Presley	1798160729
+1970	Never Going Back Again	Fleetwood Mac	1798160867
+1969	On Top Of The World	Imagine Dragons	1798161012
+1968	Need You Now	Lady A	1798161212
+1967	Tijd Genoeg	Doe Maar	1798161459
+1966	I Sat By The Ocean	Queens Of The Stone Age	1798161715
+1965	La Vie En Rose	Grace Jones	1798161961
+1964	It's A Long Way To The Top (If You Wanna Rock 'N Roll)	AC/DC	1798162177
+1963	Als Je Wint	Herman Brood & Henny Vrienten	1798162358
+1962	8 Mile	Eminem	1798162583
+1961	Mensch	Herbert Grönemeyer	1798162951
+1960	Als De Morgen Is Gekomen	Jan Smit	1798163229
+1959	Fool To Cry	The Rolling Stones	1798163413
+1958	Kissing A Fool	George Michael	1798163725
+1957	Overture (Tommy)	The Who	1798164120
+1956	Ik Hou Van Mij	Harrie Jekkers	1798164368
+1955	Breakeven	The Script	1798164534
+1954	Automatisch	Flemming	1798164785
+1953	Irgendwie Irgendwo Irgendwann	Nena	1798164965
+1952	She's The One	Robbie Williams	1798165228
+1951	Tie Your Mother Down (Albumversie)	Queen	1798165504
+1950	Black Dog	Led Zeppelin	1798165805
+1949	Run The World (Girls)	Beyoncé	1798166111
+1948	Brilliant Disguise	Bruce Springsteen	1798166363
+1947	Uptown Girl	Billy Joel	1798166622
+1946	Hollereer	De Jeugd Van Tegenwoordig	1798166825
+1945	Moondance	Van Morrison	1798167086
+1944	Slaap Lekker (Fantastig Toch)	Diggy Dex & Eva De Roovere	1798167375
+1943	Thank God It's Christmas	Queen	1798167720
+1942	Right Next Door (Because Of Me)	Robert Cray Band	1798167994
+1941	La Vie Est Belle	Diggy Dex & Vali	1798168248
+1940	My Friend	DI-RECT	1798168481
+1939	Dancing With Tears In My Eyes	Ultravox	1798168736
+1938	Turning Tables	Adele	1798169002
+1937	Will You Be There	Michael Jackson	1798169267
+1936	The Cross	Prince	1798169501
+1935	Spicks And Specks	Bee Gees	1798169802
+1934	Famous Blue Raincoat	Leonard Cohen	1798169981
+1933	What's My Age Again	Blink-182	1798170311
+1932	Hung Up	Madonna	1798170475
+1931	Eloise	Barry Ryan	1798170693
+1930	Love Me Tender	Elvis Presley	1798171037
+1929	Cold	Chris Stapleton	1798171320
+1928	I Heard It Through The Grapevine	Marvin Gaye	1798171635
+1927	Sure Know Something	KISS	1798171828
+1926	Ain't No Mountain High Enough	Marvin Gaye & Tammi Terrell	1798172054
+1925	The Power Of Love	Céline Dion	1798172209
+1924	Telephone	Lady Gaga ft. Beyoncé	1798172503
+1923	San Quentin (Live)	Johnny Cash	1798172728
+1922	De Soldaat	Nick & Simon	1798172882
+1921	Heaven	Niall Horan	1798173051
+1920	Fairground	Simply Red	1798173241
+1919	Stay	Rihanna ft. Mikky Ekko	1798173502
+1918	Fire And Rain	James Taylor	1798173747
+1917	Livin' Thing	Electric Light Orchestra	1798173947
+1916	Dare	Gorillaz	1798174159
+1915	Je Loog Tegen Mij	Drukwerk	1798174377
+1914	Panama	Van Halen	1798174587
+1913	Satisfyer	Roxy Dekker	1798175100
+1912	Vas-y (Ga Maar)	Suzan & Freek & Claude	1798175243
+1911	Run To The Water	Live	1798175454
+1910	Even Aan M'n Moeder Vragen	Bloem	1798175748
+1909	Training Season	Dua Lipa	1798175942
+1908	Every Teardrop Is A Waterfall	Coldplay	1798176175
+1907	Keep Your Head Up	Ben Howard	1798176440
+1906	Grace Kelly	Mika	1798176694
+1905	Binnen	Marco Borsato	1798176904
+1904	Praise You	Fatboy Slim	1798177204
+1903	Jan Klaassen De Trompetter	Rob de Nijs	1798177457
+1902	Don't Go Breaking My Heart	Elton John & Kiki Dee	1798177666
+1901	More Than This	Roxy Music	1798177962
+1900	Shake It Out	Florence + The Machine	1798178700
+1899	Relax	Frankie Goes To Hollywood	1798178963
+1898	Won't Get Fooled Again (Albumversie)	The Who	1798179231
+1897	Nutbush City Limits	Ike & Tina Turner	1798179777
+1896	Mmm Mmm Mmm Mmm	Crash Test Dummies	1798179986
+1895	All My Love	Coldplay	1798180240
+1894	Toveren	Herman van Veen	1798180488
+1893	Unbeschreiblich Weiblich	Nina Hagen	1798180721
+1892	Bobby Jean	Bruce Springsteen	1798180962
+1891	Kold Bloed	Bökkers	1798181220
+1890	Als De Zon Schijnt	André van Duin	1798181418
+1889	Love On The Rocks	Neil Diamond	1798181599
+1888	Blue Hotel	Chris Isaak	1798182300
+1887	Prikkebeen	Boudewijn de Groot & Elly Nieman	1798182515
+1886	Is It A Crime?	Sade	1798182799
+1885	Animals	Martin Garrix	1798183205
+1884	Starboy	The Weeknd ft. Daft Punk	1798183410
+1883	World Of Hurt	Ilse DeLange	1798183668
+1882	Fire	Floor Jansen	1798183936
+1881	Don't You Worry Child	Swedish House Mafia ft. John Martin	1798184166
+1880	Always On My Mind	Willie Nelson	1798184408
+1879	Rearviewmirror	Pearl Jam	1798184645
+1878	Riptide	Vance Joy	1798184957
+1877	Remember The Time	Michael Jackson	1798185184
+1876	Ken Je Dat Gevoel	Suzan & Freek	1798185900
+1875	Catch The Rainbow	Rainbow	1798186085
+1874	I Can't Make You Love Me	Bonnie Raitt	1798186496
+1873	Kwijt	Suzan & Freek	1798186797
+1872	No Surrender	Bruce Springsteen	1798187003
+1871	Can You Feel The Love Tonight	Elton John	1798187257
+1870	Weekend Love	Golden Earring	1798187514
+1869	I Won't Let You Down	Ph.D.	1798187784
+1868	Rockin' All Over The World	Status Quo	1798188041
+1867	All My Life	Foo Fighters	1798188272
+1866	Learning To Fly	Tom Petty & The Heartbreakers	1798188551
+1865	Tous les mêmes	Stromae	1798188808
+1864	(You're The) Devil In Disguise	Elvis Presley	1798189500
+1863	When You Say Nothing At All	Ronan Keating	1798189664
+1862	Mijn Vlakke Land	Jacques Brel	1798189933
+1861	Annabel	Hans de Booij	1798190127
+1860	Be The One	Dua Lipa	1798190358
+1859	Blank Space (Taylor's Version)	Taylor Swift	1798190584
+1858	Long Train Runnin'	Doobie Brothers	1798190840
+1857	Cruel Summer	Taylor Swift	1798191064
+1856	Kiss	Prince & The Revolution	1798191264
+1855	Everything Now	Arcade Fire	1798191514
+1854	Ruby Tuesday	The Rolling Stones	1798191819
+1853	Run Like Hell	Pink Floyd	1798192038
+1852	You Could Be Mine	Guns N' Roses	1798192279
+1851	Stop Crying Your Heart Out	Oasis	1798193100
+1850	Supermarket Flowers	Ed Sheeran	1798193418
+1849	My Baby Just Cares For Me	Nina Simone	1798193652
+1848	I Would Die 4 U	Prince & The Revolution	1798193884
+1847	Dancing In The Street	David Bowie & Mick Jagger	1798194078
+1846	Beautiful Goodbye	Amanda Marshall	1798194287
+1845	Lost Without You	Krezip	1798194589
+1844	Can't Stand Losing You	The Police	1798194802
+1843	Hunting High And Low	A-ha	1798194985
+1842	Waterloo Sunset	The Kinks	1798195231
+1841	Cowboy Like Me	Taylor Swift	1798195447
+1840	Born To Be Alive	Patrick Hernandez	1798195737
+1839	Mary Jane's Last Dance	Tom Petty & The Heartbreakers	1798195946
+1838	Lost	Frank Ocean	1798196700
+1837	Sukkel Voor De Liefde	The Opposites ft. Mr. Probz	1798196955
+1836	Something In The Way	Nirvana	1798197179
+1835	Bombtrack	Rage Against The Machine	1798197428
+1834	Pink + White	Frank Ocean	1798197694
+1833	Hart Van Mijn Gevoel	De Kast	1798197900
+1832	Purple Haze	Jimi Hendrix	1798198184
+1831	If You Don't Know Me By Now	Simply Red	1798198372
+1830	Adore You	Harry Styles	1798198591
+1829	Euphoria	Loreen	1798198819
+1828	Give Up Your Guns	The Buoys	1798199024
+1827	Fat Bottomed Girls (Albumversie)	Queen	1798199302
+1826	Blijf Bij Mij	André Hazes & Gerard Joling	1798199579
+1825	We All Stand Together	Paul McCartney & Frog Chorus	1798200300
+1824	Ben Ik Te Min	Armand	1798200590
+1823	Don't Bring Me Down	Electric Light Orchestra	1798200839
+1822	White Horse	Chris Stapleton	1798201112
+1821	Met Hart en Ziel	Tröckener Kecks	1798201406
+1820	Toxic	Britney Spears	1798201666
+1819	The Wild Places	Duncan Browne	1798201895
+1818	Burning Heart	Vandenberg	1798202285
+1817	The Way We Were	Barbra Streisand	1798202565
+1816	Memories	Within Temptation	1798202807
+1815	Man On The Moon	Kingfishr	1798203045
+1814	Love Is All	Roger Glover & Guests	1798203234
+1813	I'll Be Over You	Toto	1798203900
+1812	Bloodbuzz Ohio	The National	1798204162
+1811	New York Minute	Don Henley	1798204443
+1810	Diane	Therapy?	1798204866
+1809	Hello	Lionel Richie	1798205136
+1808	Times Were When	The Cats	1798205414
+1807	Midnight City	M83	1798205624
+1806	All You Need Is Love	The Beatles	1798205897
+1805	Remedy	The Black Crowes	1798206166
+1804	Food For Thought (Live)	UB40	1798206511
+1803	Drive	Cars	1798206793
+1802	Sing For The Moment	Eminem	1798207500
+1801	Maggie May	Rod Stewart	1798207814
+1800	Rasputin	Boney M.	1798208157
+1799	Hemel Valt	Typhoon	1798208446
+1798	Alles Wordt Beter	Emma Heesters	1798208630
+1797	Mad World	Tears For Fears	1798208844
+1796	Cold As Ice	Foreigner	1798209078
+1795	Photograph	Ed Sheeran	1798209292
+1794	Atje Voor De Sfeer	René Karst	1798209537
+1793	Nescio	Nits	1798209757
+1792	Rapper's Delight	Sugarhill Gang	1798210060
+1791	Geen Kind Meer	Karin Bloemen	1798210380
+1790	Someday	The Strokes	1798211100
+1789	Een Meisje Van 16	Boudewijn de Groot	1798211314
+1788	P.Y.T. (Pretty Young Thing)	Michael Jackson	1798211519
+1787	(I've Had) The Time Of My Life	Bill Medley & Jennifer Warnes	1798211785
+1786	Why'd You Only Call Me When You're High?	Arctic Monkeys	1798212103
+1785	Tuesday Afternoon	The Moody Blues	1798212286
+1784	Time Is On My Side	The Rolling Stones	1798212565
+1783	The Racing Rats	Editors	1798212770
+1782	Yellow Submarine	The Beatles	1798213025
+1781	Everytime I Think Of You	The Babys	1798213207
+1780	Het Midden	Pommelien Thijs & Meau	1798213459
+1779	I Can't Make You Love Me	George Michael	1798213646
+1778	Ik Wil Alleen Maar Zwemmen	Spinvis	1798213994
+1777	In Dreams	Roy Orbison	1798214700
+1776	Dakota	Stereophonics	1798214885
+1775	Once Upon A Time In The West	Dire Straits	1798215148
+1774	Walking On The Moon	The Police	1798215488
+1773	Sunrise	Norah Jones	1798215750
+1772	Sparks	Coldplay	1798215969
+1771	Nen Amerikaan	Boh Foi Toch	1798216213
+1770	T.N.T.	AC/DC	1798216416
+1769	The Monster	Eminem & Rihanna	1798216649
+1768	Rubber Band Man	Mumford & Sons & Hozier	1798216917
+1767	We Are The World	U.S.A. For Africa	1798217151
+1766	Maneater	Daryl Hall & John Oates	1798217552
+1765	Kwijt	Froukje	1798218300
+1764	Willow	Taylor Swift	1798218499
+1763	Take Me Home	Phil Collins	1798218741
+1762	Father & Friend	Alain Clark	1798219049
+1761	Tumble And Fall	Johan	1798219336
+1760	Peter Gunn Theme	Emerson, Lake & Palmer	1798219574
+1759	Wereld Zonder Jou	Marco Borsato & Trijntje Oosterhuis	1798219868
+1758	Royals	Lorde	1798220136
+1757	Raise Your Glass	P!nk	1798220357
+1756	25 Or 6 To 4 (Albumversie)	Chicago	1798220591
+1755	Dreamer	Ozzy Osbourne	1798220914
+1754	Licht Uit	The Opposites	1798221231
+1753	Fast Car	Luke Combs	1798221900
+1752	Homeward Bound	Simon & Garfunkel	1798222165
+1751	Hide In Your Shell	Supertramp	1798222318
+1750	No Limit	2 Unlimited	1798222727
+1749	Long As I Can See The Light	Creedence Clearwater Revival	1798222938
+1748	Goodbye My Lover	James Blunt	1798223145
+1747	Gute Nacht Freunde	Reinhard Mey	1798223382
+1746	Shoes Of Lightning	Racoon	1798223545
+1745	Do I Ever	Kensington	1798223763
+1744	Vrij Zijn	Marco Borsato	1798223962
+1743	Hall Of Fame	The Script ft. Will.I.Am	1798224202
+1742	Just Say Yes	Snow Patrol	1798224403
+1741	Luka	Suzanne Vega	1798224649
+1740	Sammy	Ramses Shaffy	1798224882
+1739	Stuck In The Middle With You	Stealers Wheel	1798225500
+1738	Reünie	Snelle	1798225702
+1737	Summertime	Brainbox	1798225876
+1736	Up Around The Bend	Creedence Clearwater Revival	1798226134
+1735	It's A Beautiful Day	Queen	1798226286
+1734	7 Seconds	Youssou N'Dour & Neneh Cherry	1798226439
+1733	Appleknockers Flophouse	Cuby & the Blizzards	1798226675
+1732	Natural	Imagine Dragons	1798226825
+1731	Proosten	Guus Meeuwis	1798227014
+1730	Mooi	Marco Borsato	1798227246
+1729	Thank U	Alanis Morissette	1798227502
+1728	Hey There Delilah	Plain White T's	1798227761
+1727	Boogie Wonderland	Earth, Wind & Fire & The Emotions	1798227993
+1726	Out Of Space	The Prodigy	1798228219
+1725	I Don't Live Here Anymore	The War On Drugs ft. Lucius	1798228440
+1724	Summer Night City	ABBA	1798229100
+1723	Riddles	Kensington	1798229319
+1722	You Can't Hurry Love	Phil Collins	1798229521
+1721	Pain And Misery	The Teskey Brothers	1798229692
+1720	Red Mij Niet	Maarten van Roozendaal	1798229879
+1719	Start Me Up	The Rolling Stones	1798230150
+1718	Ms. Jackson	OutKast	1798230368
+1717	Do It Again (Albumversie)	Steely Dan	1798230617
+1716	Espresso	Sabrina Carpenter	1798230975
+1715	Give It Away	Red Hot Chili Peppers	1798231152
+1714	Happiness	Jonathan Jeremiah	1798231388
+1713	One Moment In Time	Whitney Houston	1798231561
+1712	Surfin' U.S.A.	The Beach Boys	1798231850
+1711	Kalverliefde	Robert Long	1798232000
+1710	Born To Be Wild	Steppenwolf	1798232700
+1709	By The Way	Red Hot Chili Peppers	1798232916
+1708	You Should Be Dancing	Bee Gees	1798233138
+1707	Into The Mystic	Van Morrison	1798233400
+1706	Biko (Albumversie)	Peter Gabriel	1798233617
+1705	Like Toy Soldiers	Eminem	1798234033
+1704	Bad Liar	Imagine Dragons	1798234327
+1703	Human Touch	Bruce Springsteen	1798234595
+1702	Don't Answer Me	The Alan Parsons Project	1798234911
+1701	Alles Is Liefde	BLØF	1798235168
+1700	Right Down The Line	Gerry Rafferty	1798235385
+1699	Jump Around	House Of Pain	1798235608
+1698	Hold Me	The Teskey Brothers	1798236300
+1697	Yesterday When I Was Young	Charles Aznavour	1798236483
+1696	Walking In Memphis	Marc Cohn	1798236647
+1695	Pinball Wizard	The Who	1798236904
+1694	Free Fallin' (Live)	John Mayer	1798237080
+1693	7 Years	Lukas Graham	1798237342
+1692	Cleanin' Out My Closet	Eminem	1798237577
+1691	Home Again	Michael Kiwanuka	1798237851
+1690	Dancing On My Own	Robyn	1798238060
+1689	Winter In Hamburg	Frank Boeijen Groep	1798238348
+1688	Make Me Smile (Come Up And See Me)	Steve Harley & Cockney Rebel	1798238615
+1687	Afraid Of The Dark	Chef'Special	1798238844
+1686	Open Your Eyes	Guano Apes	1798239033
+1685	Mr. Bojangles	Robbie Williams	1798239220
+1684	Nightporter (Albumversie)	Japan	1798239720
+1683	In These Arms	Bon Jovi	1798240159
+1682	Rock With You	Michael Jackson	1798240451
+1681	More Than Words	Extreme	1798240694
+1680	One Vision	Queen	1798240936
+1679	Carry You Home	Alex Warren	1798241196
+1678	Zondag	Rob de Nijs	1798241382
+1677	Where The Heart Is	Haevn	1798241587
+1676	Hopeless Wanderer	Mumford & Sons	1798241847
+1675	High And Dry	Radiohead	1798242122
+1674	Hey Ya!	Outkast	1798242402
+1673	Wij Zullen Doorgaan	Ramses Shaffy	1798242675
+1672	It Ain't Over Till It's Over	Lenny Kravitz	1798242957
+1671	I Just Died In Your Arms Tonight	Cutting Crew	1798243320
+1670	1 Nacht Alleen	Doe Maar	1798243607
+1669	The Wild Rover (Live)	The Dubliners	1798243859
+1668	Green Green Grass Of Home	Tom Jones	1798244040
+1667	Loser	Roxy Dekker	1798244236
+1666	Radio	Lana Del Rey	1798244411
+1665	If You Could See Me Now	The Script	1798244638
+1664	Het Is Koud Zonder Jou	André Hazes	1798244867
+1663	It's The End Of The World As We Know It	R.E.M.	1798245126
+1662	Greatest Love Of All	Whitney Houston	1798245327
+1661	Stukje Van Mij	Meau	1798245630
+1660	Ik Bun Moar Een Eenvoudige Boerenlul	Normaal	1798245847
+1659	Long Cool Woman (In A Black Dress)	The Hollies	1798246081
+1658	Something Just Like This	The Chainsmokers & Coldplay	1798246285
+1657	Best Of You	Foo Fighters	1798246545
+1656	Last Train To London	Electric Light Orchestra	1798246920
+1655	For Bitter Or Worse	Anouk	1798247211
+1654	Twist In My Sobriety	Tanita Tikaram	1798247486
+1653	You Are So Beautiful	Joe Cocker	1798247741
+1652	The Next Episode	Dr. Dre ft. Snoop Dogg	1798247914
+1651	Secret Garden	Bruce Springsteen	1798248096
+1650	Quiero	Julio Iglesias	1798248383
+1649	Coming Up Roses	Harry Styles	1798248567
+1648	I Am The Walrus	The Beatles	1798248829
+1647	Little Talks	Of Monsters And Men	1798249126
+1646	Circles	Post Malone	1798249414
+1645	He Ain't Heavy, He's My Brother	The Hollies	1798249649
+1644	Girls Just Want To Have Fun	Cyndi Lauper	1798249919
+1643	An End Has A Start	Editors	1798250175
+1642	Mull Of Kintyre	Paul McCartney & Wings	1798250520
+1641	Maybe Tomorrow	Stereophonics	1798250814
+1640	Absolute Beginners	David Bowie	1798251061
+1639	Vluchten Kan Niet Meer	Jenny Arean & Frans Halsema	1798251356
+1638	Lost On You	LP	1798251588
+1637	One Word	Anouk	1798251797
+1636	Mercedes Benz	Janis Joplin	1798252049
+1635	Down To The Waterline (Albumversie)	Dire Straits	1798252168
+1634	The Boys Are Back In Town	Thin Lizzy	1798252413
+1633	Kan Ik Iets Voor Je Doen?	De Dijk	1798252640
+1632	Breakthru	Queen	1798252847
+1631	Waitin' On A Sunny Day	Bruce Springsteen	1798253106
+1630	Heyah Mama	K3	1798253375
+1629	Can't Stop Loving You	Phil Collins	1798253584
+1628	As Tears Go By	The Rolling Stones	1798253836
+1627	That's So True	Gracie Abrams	1798254120
+1626	Disco Inferno	The Trammps	1798254308
+1625	Too Sweet	Hozier	1798254551
+1624	Come Take My Hand	2 Brothers On The 4th Floor	1798254820
+1623	Pak Maar Mijn Hand	Nick & Simon	1798255083
+1622	Home Of The Brave	Toto	1798255317
+1621	It's Raining Men	The Weather Girls	1798255745
+1620	Jesus Of Suburbia	Green Day	1798255978
+1619	Live And Let Die	Guns N' Roses	1798256385
+1618	School's Out	Alice Cooper	1798256587
+1617	I Will Survive	Hermes House Band	1798256820
+1616	Roundabout (Albumversie)	Yes	1798257086
+1615	Close To The Edge (Albumversie)	Yes	1798257720
+1614	I'd Rather Go Blind	Etta James	1798258877
+1613	Everything She Wants	Wham!	1798259074
+1612	Memory Remains	Metallica	1798259423
+1611	I Just Might	Bruno Mars	1798259747
+1610	Max	Paolo Conte	1798260004
+1609	Devil Don't Care	DI-RECT	1798260261
+1608	Think (Blues Brothers Version)	Aretha Franklin	1798260493
+1607	Time After Time	Cyndi Lauper	1798260730
+1606	Grow Old With Me	Tom Odell	1798261017
+1605	Shut Up And Dance	Walk The Moon	1798261500
+1604	Gypsy	Fleetwood Mac	1798261749
+1603	Alie	Normaal	1798262059
+1602	Seven Wonders	Fleetwood Mac	1798262294
+1601	You're Still The One	Shania Twain	1798262552
+1600	Take It To The Limit	Eagles	1798262797
+1599	Tom Traubert's Blues (Waltzing Mathilda)	Tom Waits	1798263088
+1598	Suzie Q (Part 1)	Creedence Clearwater Revival	1798263534
+1597	De Weg	Guus Meeuwis	1798263857
+1596	Watermelon Sugar	Harry Styles	1798264165
+1595	Nickel For Goodbye	Racoon	1798264391
+1594	Lunch	Billie Eilish	1798265100
+1593	No Mercy	Racoon	1798265280
+1592	Weather With You	Crowded House	1798265440
+1591	Somebody Will Know Someday	Cuby & The Blizzards	1798265668
+1590	Pressure Makes Diamonds (2020)	Danny Vera	1798266085
+1589	Falling Slowly	Glen Hansard & Marketa Irglova	1798266299
+1588	Calling Elvis	Dire Straits	1798266546
+1587	Don't You Want Me	The Human League	1798266818
+1586	Pride And Joy	Stevie Ray Vaughan	1798267059
+1585	Talkin' Bout A Revolution	Tracy Chapman	1798267280
+1584	The First Time Ever I Saw Your Face	Roberta Flack	1798267441
+1583	For Crying Out Loud (Albumversie)	Meat Loaf	1798267695
+1582	In Your Eyes (Albumversie)	Peter Gabriel	1798268700
+1581	N'Oubliez Jamais	Joe Cocker	1798269065
+1580	Anne	Herman van Veen	1798269381
+1579	Wonderful Life	Black	1798269636
+1578	Spread Your Wings	Queen	1798269958
+1577	Sweet Sounds Of Heaven (Albumversie)	The Rolling Stones ft. Lady Gaga & Stevie Wonder	1798270268
+1576	Everybody Needs Somebody To Love	The Blues Brothers	1798270743
+1575	Talk	Coldplay	1798270982
+1574	The Thrill Is Gone	B.B. King	1798271281
+1573	Liverpool Rain	Racoon	1798271560
+1572	Save Me	Queen	1798272300
+1571	Big Log	Robert Plant	1798272552
+1570	Ga Dan!	Roxy Dekker	1798272887
+1569	Born On The Bayou	Creedence Clearwater Revival	1798273056
+1568	Nur Geträumt	Nena	1798273297
+1567	We Didn't Start The Fire	Billy Joel	1798273544
+1566	Whisky In The Jar	Thin Lizzy	1798273841
+1565	Snowman	Sia	1798274097
+1564	Torn	Natalie Imbruglia	1798274290
+1563	Schijn 'n Lichtje Op Mij	Drukwerk	1798274566
+1562	Heaven Can Wait	Meat Loaf	1798274828
+1561	The Way It Is	Bruce Hornsby & The Range	1798275140
+1560	Sailing	Christopher Cross	1798275900
+1559	Believe	Cher	1798276189
+1558	'T Roeie Klied	Rowwen Hèze	1798276469
+1557	Holding Out For A Hero	Bonnie Tyler	1798276724
+1556	Through The Echoes	Paolo Nutini	1798277044
+1555	Help!	The Beatles	1798277305
+1554	You've Got The Love	Florence + The Machine	1798277485
+1553	Beautiful People	Melanie	1798277689
+1552	The Drugs Don't Work	The Verve	1798277944
+1551	The Air That I Breathe	The Hollies	1798278290
+1550	Magic	Coldplay	1798278572
+1549	Is Dat Nou Echt?	Bankzitters	1798278870
+1548	Une Belle Histoire / Een Mooi Verhaal	Alderliefste & Paul de Leeuw	1798279500
+1547	Drive	R.E.M.	1798279797
+1546	Nu Wij Niet Meer Praten	Pommelien Thijs & Jaap Reesema	1798280090
+1545	We Don't Need Another Hero (Thunderdome)	Tina Turner	1798280308
+1544	The Rising	Bruce Springsteen	1798280592
+1543	Enola Gay	Orchestral Manoeuvres In The Dark	1798280908
+1542	Free Fallin'	Tom Petty	1798281146
+1541	Nine Million Bicycles	Katie Melua	1798281427
+1540	Heathens	Twenty One Pilots	1798281651
+1539	Bend And Break	Keane	1798281863
+1538	Pour Que Tu M'Aimes Encore	Céline Dion	1798282101
+1537	Cry Baby	Janis Joplin	1798282381
+1536	Streets Of London	Ralph McTell	1798283100
+1535	Dear Mama	2Pac	1798283422
+1534	Lovely Day	Bill Withers	1798283745
+1533	La Perla	ROSALÍA	1798284031
+1532	Best Song Ever	One Direction	1798284269
+1531	..In Paris	Kanye West & Jay-Z	1798284512
+1530	You Win Again	Bee Gees	1798284774
+1529	Sledgehammer (Albumversie)	Peter Gabriel	1798285056
+1528	Nergens Goed Voor	De Dijk	1798285395
+1527	Lonesome Rider	Volbeat ft. Sarah Blackwood	1798285700
+1526	Have A Little Faith In Me	John Hiatt	1798285987
+1525	This Must Be The Place (Naive Melody)	Talking Heads	1798286700
+1524	Love And Hate (Albumversie)	Michael Kiwanuka	1798287034
+1523	You Rock My World	Michael Jackson	1798287498
+1522	The Wind Cries Mary	Jimi Hendrix	1798287805
+1521	An American Trilogy (Live)	Elvis Presley	1798288044
+1520	Wêr Bisto	Twarres	1798288357
+1519	Is This Love	Whitesnake	1798288622
+1518	I Knew You Were Waiting (For Me)	George Michael & Aretha Franklin	1798288948
+1517	Waarom Nou Jij	Marco Borsato	1798289227
+1516	Vlieg Met Me Mee (Live)	Paul de Leeuw	1798289508
+1515	Tonight, Tonight	Smashing Pumpkins	1798290300
+1514	50 Ways To Leave Your Lover	Paul Simon	1798290579
+1513	Happy	Pharrell Williams	1798290801
+1512	Calm After The Storm	The Common Linnets	1798291056
+1511	Are You Gonna Go My Way?	Lenny Kravitz	1798291263
+1510	Don't Leave Me This Way	The Communards & Sarah Jane Morris	1798291497
+1509	Ashes To Ashes	David Bowie	1798291792
+1508	Suzanne	Herman van Veen	1798292031
+1507	Me Gustas Tu	Manu Chao	1798292289
+1506	't Dondert En 't Bliksemt	Guus Meeuwis	1798292548
+1505	21 Guns	Green Day	1798292762
+1504	Johnny B. Goode	Chuck Berry	1798293060
+1503	About A Girl (Unplugged)	Nirvana	1798293240
+1502	Driver's Seat	Sniff 'n The Tears	1798293900
+1501	Traffic	Tiësto	1798294152
+1500	24K Magic	Bruno Mars	1798294346
+1499	Unchain My Heart	Joe Cocker	1798294591
+1498	Take Five	Dave Brubeck Quartet	1798294864
+1497	How You Gonna See Me Now	Alice Cooper	1798295056
+1496	Fireflies	Owl City	1798295309
+1495	Vogue	Madonna	1798295556
+1494	Calypso	John Denver	1798295834
+1493	Met De Vlam In De Pijp	Henk Wijngaard	1798296066
+1492	What A Fool Believes	Doobie Brothers	1798296264
+1491	Theme From 'Harry's Game'	Clannad	1798296504
+1490	Take This Waltz	Leonard Cohen	1798296671
+1489	Head Over Heels	Tears For Fears	1798297500
+1488	Get Lucky	Daft Punk ft. Pharrell Williams	1798297775
+1487	Lessons In Love	Level 42	1798298040
+1486	Crazy	Seal	1798298300
+1485	This Is Not America	David Bowie & Pat Metheny Group	1798298588
+1484	Every Little Thing She Does Is Magic	The Police	1798298822
+1483	Show Me Love	Robin S	1798299059
+1482	Zitti E Buoni	Måneskin	1798299295
+1481	As	George Michael & Mary J. Blige	1798299494
+1480	I Started A Joke	Bee Gees	1798299794
+1479	You Make Lovin' Fun	Fleetwood Mac	1798299997
+1478	People Are Strange	The Doors	1798300219
+1477	Love Is A Battlefield	Pat Benatar	1798300370
+1476	This Charming Man	The Smiths	1798301100
+1475	The A Team	Ed Sheeran	1798301277
+1474	Make It Wit Chu	Queens Of The Stone Age	1798301513
+1473	Heart Of Glass	Blondie	1798301751
+1472	Tankstation	Hiigo	1798302002
+1471	Whatever It Takes	Imagine Dragons	1798302216
+1470	Isn't She Lovely (Albumversie)	Stevie Wonder	1798302426
+1469	Magnificent (She Says)	Elbow	1798302835
+1468	Geef Je Hart Niet Zomaar Weg	Racoon	1798303112
+1467	Domino	Clouseau	1798303371
+1466	Pamela (Albumversie)	Toto	1798303628
+1465	You Say	Lauren Daigle	1798303945
+1464	Something In The Orange	Zach Bryan	1798304700
+1463	Super Trouper	ABBA	1798304936
+1462	Hymn For The Weekend	Coldplay	1798305206
+1461	Last Resort	Papa Roach	1798305447
+1460	Hallelujah	Lisa Lois	1798305663
+1459	Cose Della Vita	Eros Ramazzotti & Tina Turner	1798305906
+1458	Before You Go	Lewis Capaldi	1798306209
+1457	All I Want	Kodaline	1798306440
+1456	Liberian Girl	Michael Jackson	1798306758
+1455	Golden	HUNTR/X	1798306993
+1454	Love Is A Losing Game	Amy Winehouse	1798307202
+1453	Skandal Im Sperrbezirk	Spider Murphy Gang	1798307371
+1452	Ordinary Love	U2	1798307603
+1451	Abracadabra	Lady Gaga	1798308300
+1450	Dazed And Confused	Led Zeppelin	1798308542
+1449	Ziggy Stardust	David Bowie	1798308950
+1448	'39	Queen	1798309163
+1447	Epic	Faith No More	1798309391
+1446	Songbird	Eva Cassidy	1798309705
+1445	Ride	Twenty One Pilots	1798309947
+1444	Bullet With Butterfly Wings	Smashing Pumpkins	1798310178
+1443	Welcome To The DCC	Nothing But Thieves	1798310457
+1442	Shape Of You	Ed Sheeran	1798310670
+1441	Babooshka	Kate Bush	1798310920
+1440	All I Ask	Adele	1798311149
+1439	Eternity	Alex Warren	1798311900
+1438	Binnen Zonder Kloppen	De Dijk	1798312090
+1437	Broken Wings	Mr. Mister	1798312380
+1436	House For Sale	Lucifer	1798312652
+1435	Way Down We Go	Kaleo	1798312921
+1434	Ich Bin Wie Du	Marianne Rosenberg	1798313143
+1433	Too Much Love Will Kill You	Brian May	1798313355
+1432	Treat People With Kindness	Harry Styles	1798313621
+1431	Grace	Jeff Buckley	1798313817
+1430	The Cure	Olivia Rodrigo	1798314140
+1429	Lush Life	Zara Larsson	1798314438
+1428	Lazarus	David Bowie	1798314639
+1427	Dirty Old Town	The Pogues	1798315500
+1426	Het Laatste Rondje	André Hazes	1798315729
+1425	So Lonely	The Police	1798315994
+1424	As (Albumversie)	Stevie Wonder	1798316289
+1423	Shiny Happy People	R.E.M.	1798316721
+1422	Times Are Changing	DI-RECT	1798316952
+1421	Miracle	Ilse DeLange	1798317160
+1420	Scarborough Fair	Simon & Garfunkel	1798317435
+1419	Hungry Heart	Bruce Springsteen	1798317633
+1418	King Kunta	Kendrick Lamar	1798317838
+1417	Instant Crush	Daft Punk ft. Julian Casablancas	1798318072
+1416	Motorcycle Emptiness	Manic Street Preachers	1798318329
+1415	Flink Zijn	Robert Long	1798319100
+1414	At Seventeen	Janis Ian	1798319365
+1413	Mooie Dag	BLØF	1798319604
+1412	Champagne Problems	Taylor Swift	1798319886
+1411	Thinking Out Loud	Ed Sheeran	1798320130
+1410	Killing Me Softly	Fugees	1798320409
+1409	Mad World	Michael Andrews ft. Gary Jules	1798320658
+1408	Hurt	Christina Aguilera	1798320846
+1407	You're The First, The Last, My Everything	Barry White	1798321093
+1406	Dive	Olivia Dean	1798321300
+1405	Babydoll	Jamie Miller	1798321502
+1404	Candy	Iggy Pop & Kate Pierson	1798321682
+1403	I Still Cry	Ilse DeLange	1798321942
+1402	Memory	Barbra Streisand	1798322700
+1401	Since I've Been Loving You	Led Zeppelin	1798322929
+1400	If You Leave Me Now	Chicago	1798323374
+1399	Wake Me Up Before You Go-Go	Wham!	1798323602
+1398	Niets Tussen	Froukje	1798323835
+1397	Stranger In Moscow	Michael Jackson	1798324017
+1396	I Just Can't Help Believin'	Elvis Presley	1798324264
+1395	New York State Of Mind	Billy Joel	1798324541
+1394	Heading Up High	Armin van Buuren ft. Kensington	1798324905
+1393	Tell Him	Céline Dion & Barbra Streisand	1798325139
+1392	Unstoppable	Sia	1798325430
+1391	Tequila Sunrise	Eagles	1798325647
+1390	Man On The Moon	R.E.M.	1798326120
+1389	Golden Years (Albumversie)	David Bowie	1798326418
+1388	Red Right Hand	Nick Cave & The Bad Seeds	1798326679
+1387	Pretty Fly (For A White Guy)	The Offspring	1798326983
+1386	Daughter	Pearl Jam	1798327190
+1385	Empire State Of Mind (Part 2)	Alicia Keys	1798327410
+1384	Droomland	André Hazes & Paul de Leeuw	1798327645
+1383	Josephine	Chris Rea	1798327872
+1382	My Body Isn't Ready	Sombr	1798328147
+1381	When I'm Sixty-Four	The Beatles	1798328382
+1380	The One I Love	R.E.M.	1798328559
+1379	Almost Cut My Hair	Crosby, Stills, Nash & Young	1798328776
+1378	Dani California	Red Hot Chili Peppers	1798329048
+1377	I Wish	Stevie Wonder	1798329348
+1376	The Subway	Chappell Roan	1798329720
+1375	Everybody's Changing	Keane	1798329992
+1374	The Promise You Made	Cock Robin	1798330232
+1373	Alles Wat Ademt	Rob de Nijs	1798330488
+1372	Mr. Jones	Counting Crows	1798330735
+1371	El Condor Pasa (If I Could)	Simon & Garfunkel	1798331032
+1370	In The Blood	John Mayer	1798331240
+1369	Fly Me To The Moon	Frank Sinatra	1798331509
+1368	War	Kensington	1798331681
+1367	September Morn	Neil Diamond	1798331879
+1366	Pijnstiller	Suzan & Freek	1798332138
+1365	No Ordinary Love	Sade	1798332334
+1364	Zaterdag	BLØF	1798332597
+1363	'n Vriend	André Hazes	1798332904
+1362	It Must Have Been Love	Roxette	1798333320
+1361	Roadhouse Blues	The Doors	1798333600
+1360	Non Non Rien n'a Changé	Les Poppys	1798333863
+1359	Stand By Me	Ben E. King	1798334074
+1358	We Come 1	Faithless	1798334264
+1357	S.O.S.	ABBA	1798334510
+1356	Never Gonna Give You Up	Rick Astley	1798334726
+1355	Road Trippin'	Red Hot Chili Peppers	1798334949
+1354	Forever Autumn	Jeff Wayne & Justin Hayward	1798335175
+1353	When The Party's Over	Billie Eilish	1798335452
+1352	Oxygène Pt. 4	Jean Michel Jarre	1798335672
+1351	Home	Dotan	1798335930
+1350	L.A. Song (Albumversie)	Beth Hart	1798336208
+1349	The Living Years	Mike & The Mechanics	1798336468
+1348	Verdammt Ich Lieb' Dich	Matthias Reim	1798336920
+1347	It's A Sin	Pet Shop Boys	1798337153
+1346	Scarlet Ribbons	The Cats	1798337475
+1345	Lonely Boy	The Black Keys	1798337690
+1344	Eternal Flame	The Bangles	1798337904
+1343	Nights On Broadway	Bee Gees	1798338161
+1342	Silence (Tiësto Mix)	Delerium ft. Sarah McLachlan	1798338405
+1341	Out Of Touch	Daryl Hall & John Oates	1798338666
+1340	August	Taylor Swift	1798338949
+1339	Baggy Trousers	Madness	1798339232
+1338	Raspberry Beret	Prince & The Revolution	1798339416
+1337	Living In Another World	Talk Talk	1798339650
+1336	Times Like These	Foo Fighters	1798339926
+1335	Walking On A Dream	Empire Of The Sun	1798340207
+1334	Midnight Train To Georgia	Gladys Knight & The Pips	1798340520
+1333	Poker Face	Lady Gaga	1798340776
+1332	Top Of The World	Carpenters	1798341036
+1331	Stars	Simply Red	1798341232
+1330	I Wish It Would Rain Down	Phil Collins	1798341494
+1329	The Devil Made Me Do It	Golden Earring	1798341837
+1328	I Want You	Elvis Costello	1798342062
+1327	Still D.R.E.	Dr. Dre ft. Snoop Dogg	1798342433
+1326	Heaven Must Be Missing An Angel	Tavares	1798342729
+1325	A Change Is Gonna Come	Sam Cooke	1798342962
+1324	Mirrors	Justin Timberlake	1798343175
+1323	Ik Leef Mijn Eigen Leven	André Hazes	1798343473
+1322	De Boer Dat Is De Keerl	Normaal	1798343780
+1321	90s Kid	DI-RECT	1798344120
+1320	Cambodia	Kim Wilde	1798344326
+1319	Let Love Rule	Lenny Kravitz	1798344573
+1318	Breathe	The Prodigy	1798344926
+1317	No Good (Start The Dance)	The Prodigy	1798345177
+1316	Caribbean Blue	Enya	1798345427
+1315	Voor Ik Vergeet	Spinvis	1798345674
+1314	Zwoele Zomernachten	Rutger van Barneveld	1798345939
+1313	Little Wing	Jimi Hendrix	1798346143
+1312	Message To My Girl	Split Enz	1798346299
+1311	Farewell To The Fairground	White Lies	1798346554
+1310	Rebel Rebel	David Bowie	1798346803
+1309	Voltooid Verleden Tijd	Is Ook Schitterend	1798347085
+1308	Shake It Off (Taylor's Version)	Taylor Swift	1798347384
+1307	Going Home: Theme Of The Local Hero	Mark Knopfler	1798347900
+1306	Need Your Love So Bad	Fleetwood Mac	1798348214
+1305	Teenage Dirtbag	Wheatus	1798348448
+1304	Autobahn	Kraftwerk	1798348706
+1303	Because The Night	Patti Smith Group	1798348920
+1302	Keep On Loving You	REO Speedwagon	1798349141
+1301	Listen To The Music	Doobie Brothers	1798349359
+1300	Castle On The Hill	Ed Sheeran	1798349588
+1299	Wanted Dead Or Alive	Bon Jovi	1798349864
+1298	Teach Your Children	Crosby, Stills, Nash & Young	1798350130
+1297	Heaven Knows I'm Miserable Now	The Smiths	1798350313
+1296	Glycerine	Bush	1798350545
+1295	Nice To Each Other	Olivia Dean	1798350820
+1294	Vriendschap	Het Goede Doel	1798351500
+1293	Locomotive Breath (Albumversie)	Jethro Tull	1798351777
+1292	Ze Huilt Maar Ze Lacht	Maan	1798352075
+1291	Home By The Sea	Genesis	1798352294
+1290	Grenade	Bruno Mars	1798352612
+1289	White Flag	Dido	1798352860
+1288	With Arms Wide Open	Creed	1798353133
+1287	Hier Komt De Storm	Frank Boeijen Groep	1798353399
+1286	Frozen	Madonna	1798353698
+1285	What's Love Got To Do With It	Tina Turner	1798354039
+1284	Hard Sun	Eddie Vedder	1798354302
+1283	London Calling	The Clash	1798355100
+1282	Everybody (Backstreet's Back)	Backstreet Boys	1798355334
+1281	Trouble	Coldplay	1798355590
+1280	You Do Something To Me	Paul Weller	1798355894
+1279	Can't Hold Us	Macklemore & Ryan Lewis ft. Ray Dalton	1798356142
+1278	I Follow Rivers	Triggerfinger	1798356434
+1277	Gimme All Your Lovin'	ZZ Top	1798356682
+1276	Follow The Sun	Xavier Rudd	1798356922
+1275	Guilty	Barbra Streisand & Barry Gibb	1798357182
+1274	Sowing The Seeds Of Love	Tears For Fears	1798357477
+1273	La Isla Bonita	Madonna	1798357754
+1272	The Times They Are A-Changin'	Bob Dylan	1798358031
+1271	Anti-Hero	Taylor Swift	1798358700
+1270	I Can't Sleep Without You (Naked)	Golden Earring	1798358922
+1269	You Know I'm No Good	Amy Winehouse	1798359158
+1268	Wat Zou Je Doen?	BLØF	1798359438
+1267	Voodoo Child (Slight Return)	Jimi Hendrix	1798359724
+1266	Night Fever	Bee Gees	1798360059
+1265	We Are The People	Empire Of The Sun	1798360296
+1264	Do They Know It's Christmas	Band Aid	1798360587
+1263	To Love Somebody	Bee Gees	1798360827
+1262	Two Out Of Three Ain't Bad (Albumversie)	Meat Loaf	1798361021
+1261	Black Velvet (Albumversie)	Alannah Myles	1798361370
+1260	Hier Encore	Charles Aznavour	1798361679
+1259	Perhaps Love	John Denver & Placido Domingo	1798362300
+1258	Just Can't Get Enough (Live)	Depeche Mode	1798362493
+1257	Bagagedrager	Spinvis	1798362742
+1256	Save Your Tears	The Weeknd	1798362996
+1255	Love The Way You Lie	Eminem & Rihanna	1798363230
+1254	Resistance (Albumversie)	Muse	1798363510
+1253	Laat Me Los	S10 & BLØF	1798363873
+1252	Proud Mary	Creedence Clearwater Revival	1798364093
+1251	Glory Days	Bruce Springsteen	1798364292
+1250	Words	Bee Gees	1798364554
+1249	My Sweet Lord	George Harrison	1798364762
+1248	Lippy Kids (Albumversie)	Elbow	1798365055
+1247	Just The Way You Are	Bruno Mars	1798365900
+1246	Pa	Doe Maar	1798366138
+1245	Madness	Muse	1798366366
+1244	Manchild	Sabrina Carpenter	1798366601
+1243	Oscar Winning Tears	RAYE	1798366831
+1242	Anyplace, Anywhere, Anytime	Nena & Kim Wilde	1798367033
+1241	Cupido	Bankzitters	1798367276
+1240	Kingston Town	UB40	1798367437
+1239	Sailing To Philadelphia (Albumversie)	Mark Knopfler & James Taylor	1798367670
+1238	Off The Wall	Michael Jackson	1798368014
+1237	Adem Je In	S10	1798368278
+1236	Club Tropicana	Wham!	1798368523
+1235	Hoe Het Danst	Marco Borsato, Armin van Buuren & Davina Michelle	1798368772
+1234	Fluorescent Adolescent	Arctic Monkeys	1798369500
+1233	Lust For Life	Iggy Pop	1798369702
+1232	Holiday	Green Day	1798370039
+1231	Ain't Got No I Got Life (Original)	Nina Simone	1798370298
+1230	Amerika	Rammstein	1798370456
+1229	So Long Marianne	Leonard Cohen	1798370709
+1228	Down Down	Status Quo	1798371065
+1227	Niet Voor Het Laatst	Rob de Nijs	1798371320
+1226	Praying For Time	George Michael	1798371600
+1225	Virtual Insanity	Jamiroquai	1798371909
+1224	Bedshaped	Keane	1798372162
+1223	Somebody Told Me	The Killers	1798372422
+1222	Stiekem	Maan x Goldband	1798373100
+1221	Love Story (Taylor's Version)	Taylor Swift	1798373327
+1220	Avalon	Roxy Music	1798373592
+1219	Jumpin' Jack Flash	The Rolling Stones	1798373864
+1218	So Far Away (Albumversie)	Dire Straits	1798374105
+1217	Oh Well (Albumversie)	Fleetwood Mac	1798374433
+1216	Mia	Gorki	1798375000
+1215	Question (Albumversie)	The Moody Blues	1798375356
+1214	Leef	André Hazes Jr.	1798375716
+1213	The Way You Make Me Feel	Michael Jackson	1798375958
+1212	Pyro	Kings Of Leon	1798376700
+1211	Als Het Golft	De Dijk	1798376974
+1210	Hijo De La Luna	Mecano	1798377212
+1209	Why Does My Heart Feel So Bad	Moby	1798377494
+1208	Walk On The Wild Side	Lou Reed	1798377743
+1207	You Took The Words Right Out Of My Mouth (Hot Summer Night)  (Albumversie)	Meat Loaf	1798378018
+1206	Another One Bites The Dust	Queen	1798378348
+1205	Denis	Blondie	1798378583
+1204	Dodenrit	Drs. P	1798378742
+1203	Hilversum 3	Herman van Veen	1798379075
+1202	West End Girls	Pet Shop Boys	1798379327
+1201	Locked Out Of Heaven	Bruno Mars	1798379589
+1200	Black Magic Woman	Santana	1798380300
+1199	Miss You	The Rolling Stones	1798380545
+1198	Texas Hold 'Em	Beyoncé	1798380786
+1197	Is Dit Alles	Doe Maar	1798381051
+1196	All The Small Things	Blink-182	1798381333
+1195	The Unforgiven III	Metallica	1798381534
+1194	In A Lifetime	Clannad & Bono	1798382029
+1193	De Stad Amsterdam	Acda en De Munnik	1798382249
+1192	Het Land Van Maas En Waal	Boudewijn de Groot	1798382426
+1191	When I Was Your Man	Bruno Mars	1798382633
+1190	Use Somebody	Kings Of Leon	1798382877
+1189	I Have Nothing	Whitney Houston	1798383137
+1188	Radio	Rammstein	1798383900
+1187	Il Volo	Zucchero	1798384203
+1186	Sandstorm	Darude	1798384478
+1185	Think I'm In Love with You (Live)	Chris Stapleton & Dua Lipa	1798384727
+1184	In Bloom	Nirvana	1798385029
+1183	If You Tolerate This Your Children Will Be Next	Manic Street Preachers	1798385308
+1182	Dat Ik Je Mis	Maaike Ouboter	1798385626
+1181	I'll Take Care Of You (Albumversie)	Beth Hart & Joe Bonamassa	1798385908
+1180	Bird Of Paradise	Snowy White	1798386242
+1179	The Dolphin's Cry	Live	1798386518
+1178	Your Love	Outfield	1798386804
+1177	Blaosmuziek	Gé Reinders	1798387500
+1176	Marian	The Cats	1798387739
+1175	Listen To Your Heart  (Albumversie)	Roxette	1798387979
+1174	I'm Not So Tough	Ilse DeLange	1798388336
+1173	Big Love	Fleetwood Mac	1798388635
+1172	Love Hurts	Nazareth	1798388879
+1171	Dromen In Kleur	Suzan & Freek	1798389140
+1170	Killer/Papa Was A Rollin' Stone (Live)	George Michael	1798389364
+1169	Better Man	Pearl Jam	1798389648
+1168	Undisclosed Desires	Muse	1798389940
+1167	That's Life	Frank Sinatra	1798390203
+1166	Black Or White	Michael Jackson	1798390418
+1165	Road To Nowhere	Talking Heads	1798391100
+1164	La Solitudine	Laura Pausini	1798391369
+1163	Sugardaddy	Roxy Dekker	1798391610
+1162	Take The Long Way Home (Albumversie)	Supertramp	1798391750
+1161	Friends Will Be Friends	Queen	1798392067
+1160	Beds Are Burning	Midnight Oil	1798392325
+1159	Ik Meen 't	André Hazes	1798392588
+1158	Stapelgek	Bankzitters	1798392808
+1157	Mooi Liedje	Acda en De Munnik	1798392992
+1156	The Reflex	Duran Duran	1798393179
+1155	Black Betty (Albumversie)	Ram Jam	1798393454
+1154	Never Be Clever	Herman Brood & His Wild Romance	1798393699
+1153	You Have Been Loved	George Michael	1798393893
+1152	Band On The Run	Paul McCartney & Wings	1798394700
+1151	Dance Me To The End Of Love	Leonard Cohen	1798395022
+1150	Ik Wou Dat Ik Jou Was	Veldhuis & Kemper	1798395303
+1149	Sir Duke	Stevie Wonder	1798395550
+1148	Wanna Be Startin' Somethin'	Michael Jackson	1798395791
+1147	Human	Rag'n'Bone Man	1798396051
+1146	Als Ik God Was	Froukje	1798396260
+1145	Million Years Ago	Adele	1798396441
+1144	Why Worry (Albumversie)	Dire Straits	1798396677
+1143	Brown Sugar	The Rolling Stones	1798397187
+1142	Bad Dreams	Teddy Swims	1798397427
+1141	When The Sun Goes Down	Arctic Monkeys	1798397621
+1140	How Do I Say Goodbye	Dean Lewis	1798398300
+1139	My Heart Will Go On	Céline Dion	1798398459
+1138	De Leven	Sef	1798398741
+1137	Kiwi	Harry Styles	1798398974
+1136	The Gambler	Kenny Rogers	1798399148
+1135	White Room (Albumversie)	Cream	1798399353
+1134	Uncertain Smile (Albumversie)	The The	1798399652
+1133	Adagio For Strings	Tiësto	1798400067
+1132	You're The Voice	John Farnham	1798400269
+1131	My Silver Lining	First Aid Kit	1798400565
+1130	The Man Who Sold The World	David Bowie	1798400768
+1129	Dromen Zijn Bedrog	Marco Borsato	1798401006
+1128	The Lady In Red	Chris de Burgh	1798401249
+1127	Crazy On You	Heart	1798401900
+1126	You've Got A Friend	Carole King	1798402164
+1125	California Love	2Pac ft. Dr. Dre	1798402481
+1124	Nookie	Limp Bizkit	1798402729
+1123	More Than A Woman	Bee Gees	1798403006
+1122	Don't Give Up The Fight	Racoon	1798403210
+1121	Our House	Madness	1798403418
+1120	I Have A Dream	ABBA	1798403628
+1119	This Town	Niall Horan	1798403919
+1118	Live To Tell	Madonna	1798404156
+1117	Opalite	Taylor Swift	1798404434
+1116	Goodbye Stranger (Albumversie)	Supertramp	1798404675
+1115	Get Back	The Beatles	1798405500
+1114	Zij	Marco Borsato	1798405691
+1113	Time Is Running Out	Muse	1798405934
+1112	Here Without You	3 Doors Down	1798406170
+1111	Four Seasons In One Day	Crowded House	1798406405
+1110	Pain	The War On Drugs	1798406573
+1109	Lost	Anouk	1798406903
+1108	Rosie	Claw Boys Claw	1798407125
+1107	In A Gadda Da Vida (Albumversie)	Iron Butterfly	1798407392
+1106	She's A Rainbow	The Rolling Stones	1798408413
+1105	De Zon Op	Diggy Dex	1798409100
+1104	Hunger Strike	Temple Of The Dog	1798409324
+1103	Pure Morning	Placebo	1798409584
+1102	Con Te Partiro	Andrea Bocelli	1798409839
+1101	It's A Long Way There (Albumversie)	Little River Band	1798410101
+1100	Beautiful Noise	Neil Diamond	1798410632
+1099	Woman In Love	Barbra Streisand	1798410855
+1098	Strawberry Fields Forever	The Beatles	1798411097
+1097	Sky And Sand	Paul Kalkbrenner	1798411357
+1096	Comptine D'un Autre Ete, L'Apres Midi (Amelie)	Yann Tiersen	1798411603
+1095	The Real Slim Shady	Eminem	1798411765
+1094	Feeling Good	Nina Simone	1798412047
+1093	Year Of Summer	Wildstylez ft. Niels Geusebroek	1798412520
+1092	Weekend	Earth & Fire	1798412725
+1091	Here I Go Again	Whitesnake	1798412971
+1090	At Last	Etta James	1798413241
+1089	Sweet Disposition	The Temper Trap	1798413459
+1088	True Colors	Cyndi Lauper	1798413726
+1087	Munich	Editors	1798413988
+1086	Let Me Entertain You	Robbie Williams	1798414249
+1085	Cardigan	Taylor Swift	1798414549
+1084	The Loneliest	Måneskin	1798414825
+1083	Bestel Mar	Rowwen Hèze	1798415078
+1082	Bloedend Hart	De Dijk	1798415303
+1081	Good 4 U	Olivia Rodrigo	1798415561
+1080	Find The River	R.E.M.	1798415776
+1079	Bitterzoet	Eefje de Visser	1798416120
+1078	Kristallnaach	BAP	1798416391
+1077	Everglow (Albumversie)	Coldplay	1798416720
+1076	Tainted Love	Soft Cell	1798417035
+1075	Sharp Dressed Man (Albumversie)	ZZ Top	1798417229
+1074	Go Like Elijah	Chi Coltrane	1798417516
+1073	Vlinder	Rowwen Hèze	1798417783
+1072	Baby Can I Hold You	Tracy Chapman	1798418045
+1071	Army Dreamers	Kate Bush	1798418269
+1070	Everything I Wanted	Billie Eilish	1798418494
+1069	Back Home	Golden Earring	1798418771
+1068	Human	The Killers	1798419031
+1067	Mushanga	Toto	1798419309
+1066	Hey Joe	Jimi Hendrix	1798419720
+1065	9 Crimes	Damien Rice	1798419946
+1064	Where Is The Love	The Black Eyed Peas	1798420191
+1063	Common People	Pulp	1798420450
+1062	Nederwiet (Albumversie)	Doe Maar	1798420721
+1061	How To Save A Life	The Fray	1798421160
+1060	All I Need	Air	1798421450
+1059	Candy	Paolo Nutini	1798421738
+1058	I Alone	Live	1798421981
+1057	Sailing	Rod Stewart	1798422228
+1056	Michelle	The Beatles	1798422513
+1055	Halo	Beyoncé	1798422702
+1054	Jesus He Knows Me	Genesis	1798422954
+1053	Carry On Wayward Son (Albumversie)	Kansas	1798423320
+1052	Hammer To Fall (Albumversie)	Queen	1798423675
+1051	I Gotta Feeling	The Black Eyed Peas	1798423971
+1050	Venus	Shocking Blue	1798424252
+1049	Zandloper	Typhoon	1798424473
+1048	Later Als Ik Groter Ben	BLØF	1798424703
+1047	The Spirit Of Radio (Albumversie)	Rush	1798424941
+1046	Jailhouse Rock	Elvis Presley	1798425272
+1045	Life's What You Make It	Talk Talk	1798425454
+1044	Rain Down On Me	Kane	1798425756
+1043	Mrs. Robinson	Simon & Garfunkel	1798426036
+1042	Adventure Of A Lifetime	Coldplay	1798426313
+1041	I Heard It Through The Grapevine	Creedence Clearwater Revival	1798426568
+1040	Memories	Earth & Fire	1798426920
+1039	Lovesong	The Cure	1798427142
+1038	Like A Rolling Stone (Albumversie)	Bob Dylan	1798427374
+1037	Big In Japan	Alphaville	1798427762
+1036	Wannabe	Spice Girls	1798428015
+1035	Son Of A Preacher Man	Dusty Springfield	1798428206
+1034	Lyin' Eyes	Eagles	1798428370
+1033	Watskeburt?!	De Jeugd Van Tegenwoordig	1798428648
+1032	A Boy Named Sue (Live)	Johnny Cash	1798428882
+1031	You Want It Darker	Leonard Cohen	1798429131
+1030	Close To Me	The Cure	1798429435
+1029	Vrijheid, Gelijkheid, Zusterschap	Sophie Straat	1798429679
+1028	Pompeii	Bastille	1798429891
+1027	Send Me An Angel	Scorpions	1798430129
+1026	Streets	Kensington	1798430520
+1025	One Of These Days	Pink Floyd	1798430730
+1024	Duurt Te Lang	Davina Michelle	1798431055
+1023	Golden	Harry Styles	1798431231
+1022	Good Luck, Babe!	Chappell Roan	1798431462
+1021	Let's Go Crazy	Prince	1798431700
+1020	Night Changes	One Direction	1798432001
+1019	One More Try	George Michael	1798432248
+1018	End Of Beginning	Djo	1798432620
+1017	I See Fire	Ed Sheeran	1798432802
+1016	Pictures Of You	The Cure	1798433082
+1015	Daar Gaat Ze	Clouseau	1798433389
+1014	Knockin' On Heaven's Door	Bob Dylan	1798433632
+1013	Better Days	Dermot Kennedy	1798433808
+1012	I Wanna Dance With Somebody (Who Loves Me) (Albumversie)	Whitney Houston	1798434300
+1011	Blauwe Dag	Suzan & Freek	1798434611
+1010	Massachusetts	Bee Gees	1798434816
+1009	Les Lacs Du Connemara	Michel Sardou	1798434973
+1008	Blowin' In The Wind	Bob Dylan	1798435359
+1007	Crime Of The Century	Supertramp	1798435549
+1006	All I Want For Christmas Is You	Mariah Carey	1798435905
+1005	Could You Be Loved	Bob Marley & The Wailers	1798436169
+1004	Breakfast In America	Supertramp	1798436410
+1003	Changes	David Bowie	1798436591
+1002	Bad Romance	Lady Gaga	1798436820
+1001	Diamonds On The Soles Of Her Shoes (Albumversie)	Paul Simon	1798437083
+1000	Europapa (Albumversie)	Joost	1798437900
+999	Sloop John B	The Beach Boys	1798438128
+998	Dark Necessities	Red Hot Chili Peppers	1798438340
+997	Fade Into You	Mazzy Star	1798438619
+996	Tiny Dancer	Elton John	1798438937
+995	Daughters	John Mayer	1798439350
+994	My Way	Herman Brood	1798439627
+993	Sgt. Pepper's Lonely Hearts Club Band	The Beatles	1798439950
+992	Rooster (Albumversie)	Alice In Chains	1798440111
+991	Eyes Without A Face	Billy Idol	1798440524
+990	Hedonism (Just Because You Feel Good)	Skunk Anansie	1798440812
+989	Heart-Shaped Box	Nirvana	1798441500
+988	Een Teken	Froukje	1798441803
+987	Eye Of The Tiger	Survivor	1798441957
+986	Chandelier	Sia	1798442209
+985	Christmas Lights	Coldplay	1798442445
+984	Het Is Een Nacht (Levensecht)	Guus Meeuwis & Vagant	1798442712
+983	Sweet Home Alabama	Lynyrd Skynyrd	1798443017
+982	Red Red Wine	UB40	1798443322
+981	Night Boat To Cairo	Madness	1798443529
+980	Simple Man	Lynyrd Skynyrd	1798443763
+979	Birds	Anouk	1798444145
+978	You Can Call Me Al	Paul Simon	1798444348
+977	Is She Really Going Out With Him? (Live)	Joe Jackson	1798445100
+976	Scenes From An Italian Restaurant	Billy Joel	1798445379
+975	Voulez-Vous	ABBA	1798445857
+974	Girl	Anouk	1798446186
+973	Love Like Blood	Killing Joke	1798446418
+972	Behind Blue Eyes	Limp Bizkit	1798446704
+971	Texas Sun	Khruangbin & Leon Bridges	1798446996
+970	Lemon Tree	Fools Garden	1798447269
+969	Ventura Highway	America	1798447481
+968	Afscheid Nemen Bestaat Niet	Marco Borsato	1798447705
+967	Plush	Stone Temple Pilots	1798447961
+966	The Eve Of The War (Albumversie)	Jeff Wayne & Justin Hayward	1798448700
+965	So Long	Fischer-Z	1798449280
+964	Breathe (In The Air)	Pink Floyd	1798449529
+963	One More Time	Daft Punk	1798449733
+962	Thunder	Imagine Dragons	1798450001
+961	How Soon Is Now?	The Smiths	1798450224
+960	It's My Life	Talk Talk	1798450473
+959	L'amour Toujours	Gigi D'agostino	1798450730
+958	Born This Way	Lady Gaga	1798451003
+957	Prachtig Mooie Dag	Daniël Lohues	1798451298
+956	Roll Over Lay Down (Live)	Status Quo	1798451494
+955	Arcade	Duncan Laurence	1798452300
+954	On Melancholy Hill	Gorillaz	1798452540
+953	Try	P!nk	1798452796
+952	Papa Was A Rolling Stone (Albumversie)	The Temptations	1798453097
+951	The Unforgiven II (Albumversie)	Metallica	1798453872
+950	Smack My Bitch Up	The Prodigy	1798454323
+949	She Flies On Strange Wings (Albumversie)	Golden Earring	1798454666
+948	Walk	Foo Fighters	1798455165
+947	Personal Jesus	Depeche Mode	1798455900
+946	Real Men	Joe Jackson	1798456144
+945	Kids	MGMT	1798456409
+944	You	Ten Sharp	1798456658
+943	Belle Hélène	Doe Maar	1798456947
+942	The Family Tree	Venice	1798457131
+941	This Is What It Feels Like	Armin van Buuren ft. Trevor Guthrie	1798457354
+940	Lola (Live)	The Kinks	1798457579
+939	Go With The Flow	Queens Of The Stone Age	1798457846
+938	Dreamer	Supertramp	1798458047
+937	Blauwe Ruis	BLØF	1798458278
+936	Running To Stand Still	U2	1798458565
+935	Amigo	Chef'Special	1798458842
+934	Homecoming	Kanye West & Chris Martin	1798459500
+933	I Bet You Look Good On The Dancefloor	Arctic Monkeys	1798459723
+932	Candle In The Wind 1997	Elton John	1798459915
+931	Take A Chance On Me	ABBA	1798460179
+930	Have I Told You Lately	Van Morrison	1798460447
+929	Let Her Go	Passenger	1798460728
+928	I Want It That Way	Backstreet Boys	1798461001
+927	Shout	Tears For Fears	1798461237
+926	Bloemkôle	Oôs Joôs	1798461529
+925	De Diepte	S10	1798461765
+924	Je Blik Richting Mij	Bankzitters	1798461958
+923	Follow You Follow Me	Genesis	1798462123
+922	Mijn Houten Hart	De Poema's	1798462361
+921	The Passenger	Iggy Pop	1798463100
+920	New Kid In Town	Eagles	1798463420
+919	I Will Survive	Gloria Gaynor	1798463765
+918	Once In A Lifetime	Talking Heads	1798463991
+917	Sebastian (Albumversie)	Cockney Rebel	1798464289
+916	You Give Love A Bad Name	Bon Jovi	1798464741
+915	You'll Never Walk Alone	Lee Towers	1798465004
+914	Runnin' With The Devil	Van Halen	1798465231
+913	Alors On Danse	Stromae	1798465488
+912	Sabotage	Beastie Boys	1798465735
+911	Tinseltown In The Rain	The Blue Nile	1798465955
+910	1979	Smashing Pumpkins	1798466700
+909	Luv U More	DJ Paul Elstak	1798466992
+908	Unchained Melody	Righteous Brothers	1798467259
+907	Oya Lélé	K3	1798467508
+906	Waiting On A Friend	The Rolling Stones	1798467766
+905	Civil War	Guns N' Roses	1798468077
+904	My Hero (Live)	Foo Fighters	1798468571
+903	Bliss	Muse	1798468886
+902	Red Eyes (Albumversie)	The War On Drugs	1798469199
+901	Not An Addict	K's Choice	1798469532
+900	The Turn Of A Friendly Card Part 1	The Alan Parsons Project	1798470300
+899	Jersey Girl (Live)	Bruce Springsteen	1798470471
+898	Jungleland	Bruce Springsteen	1798470848
+897	What A Wonderful World	Louis Armstrong	1798471444
+896	Tears Dry On Their Own	Amy Winehouse	1798471602
+895	Moonlight Shadow	Mike Oldfield & Maggie Reilly	1798471807
+894	Morning Has Broken	Cat Stevens	1798472039
+893	Light My Fire (Albumversie)	The Doors	1798472258
+892	Leave The Door Open	Silk Sonic (Bruno Mars & Anderson .Paak)	1798472706
+891	Stiekem Gedanst	Toontje Lager	1798472969
+890	Edge Of Seventeen	Stevie Nicks	1798473199
+889	Owner Of A Lonely Heart	Yes	1798473900
+888	Happier Than Ever (Albumversie)	Billie Eilish	1798474177
+887	Let's Dance	David Bowie	1798474488
+886	Berghain	ROSALÍA ft. Björk & Yves Tumor	1798474756
+885	Gravity	John Mayer	1798474951
+884	Bright Eyes	Art Garfunkel	1798475214
+883	Guaranteed	Eddie Vedder	1798475463
+882	Our House	Crosby, Stills, Nash & Young	1798475640
+881	Faster	Within Temptation	1798475832
+880	Stand My Ground	Within Temptation	1798476046
+879	Dat Komt Door Jou	Guus Meeuwis	1798476329
+878	All I Want Is You (Albumversie)	U2	1798476633
+877	Going To A Town	Rufus Wainwright	1798477500
+876	Sometimes It Snows In April	Prince & The Revolution	1798477764
+875	Father And Son	Cat Stevens	1798478193
+874	Disarm	Smashing Pumpkins	1798478425
+873	Story Of My Life	One Direction	1798478642
+872	Don't Stop 'Til You Get Enough (Albumversie)	Michael Jackson	1798478879
+871	Sweet Goodbyes	Krezip	1798479256
+870	In Your Arms	Chef'Special	1798479460
+869	Malle Babbe	Rob de Nijs	1798479690
+868	Musica E (Albumversie)	Eros Ramazzotti	1798479964
+867	She's Not There (Albumversie)	Santana	1798481100
+866	Don't Speak	No Doubt	1798481338
+865	In The Dutch Mountains	Nits	1798481602
+864	Unintended	Muse	1798481811
+863	Hou Vol Hou Vast	BLØF	1798482048
+862	(Everything I Do) I Do It For You	Bryan Adams	1798482295
+861	Onderuit	De Dijk	1798482547
+860	Time To Say Goodbye	Andrea Bocelli & Sarah Brightman	1798482861
+859	Save A Prayer	Duran Duran	1798483106
+858	Be My Number Two	Joe Jackson	1798483334
+857	Ben	Michael Jackson	1798483601
+856	I Say A Little Prayer	Aretha Franklin	1798483762
+855	Just Give Me A Reason	P!nk ft. Nate Ruess	1798483976
+854	Bigmouth Strikes Again	The Smiths	1798484700
+853	Memories	Maroon 5	1798484896
+852	Uninvited	Alanis Morissette	1798485092
+851	Only Time	Enya	1798485374
+850	Run To You	Bryan Adams	1798485599
+849	Barracuda	Heart	1798485839
+848	Goodbye Yellow Brick Road	Elton John	1798486108
+847	Undressed	Sombr	1798486305
+846	Circle Of Life	Elton John	1798486492
+845	Zelfs Je Naam Is Mooi	Henk Westbroek	1798486785
+844	One Step Beyond	Madness	1798487056
+843	Let There Be Rock	AC/DC	1798487203
+842	Niet Of Nooit Geweest	Acda en De Munnik	1798487577
+841	The Weight	The Band	1798488300
+840	Patience	Guns N' Roses	1798488576
+839	Sound And Vision	David Bowie	1798488931
+838	Auto Vliegtuug	Rowwen Hèze	1798489120
+837	Nothing Rhymed	Gilbert O'Sullivan	1798489352
+836	Sign 'O' The Times (Albumversie)	Prince	1798489557
+835	What I've Done	Linkin Park	1798489856
+834	Jimmy	Boudewijn de Groot	1798490061
+833	Sovereign Light Cafe	Keane	1798490295
+832	River Deep Mountain High	Ike & Tina Turner	1798490509
+831	Like A Hurricane (Albumversie)	Neil Young	1798490730
+830	All Of Me	John Legend	1798491236
+829	Jump	Van Halen	1798491900
+828	Leningrad	Billy Joel	1798492144
+827	Burning Love	Elvis Presley	1798492388
+826	What It Is	Mark Knopfler	1798492552
+825	Pink Pony Club	Chappell Roan	1798492762
+824	You're My Best Friend	Queen	1798493020
+823	Have A Little Faith	Son Mieux	1798493192
+822	Zwart Wit	Frank Boeijen Groep	1798493368
+821	Morgen Wordt Fantastisch	Acda en De Munnik	1798493555
+820	(You Make Me Feel Like A) Natural Woman	Aretha Franklin	1798493713
+819	Dracula	Tame Impala	1798493875
+818	Tonight (Live)	Tina Turner & David Bowie	1798494079
+817	Live Forever	Oasis	1798494296
+816	Land Of Confusion	Genesis	1798494515
+815	Fernando	ABBA	1798494801
+814	Give A Little Bit	Supertramp	1798495500
+813	Samba Pa Ti	Santana	1798495751
+812	Just Like Heaven	The Cure	1798496028
+811	Heal The World	Michael Jackson	1798496243
+810	Clint Eastwood	Gorillaz	1798496519
+809	Liefde Van Later	Herman van Veen	1798496746
+808	Someone Somewhere In Summertime	Simple Minds	1798496950
+807	Weak	Skunk Anansie	1798497228
+806	Wild Is The Wind	David Bowie	1798497443
+805	New Gold Dream (81-82-83-84) (Albumversie)	Simple Minds	1798497802
+804	'n Beetje Verliefd	André Hazes	1798498139
+803	Firestarter	The Prodigy	1798498394
+802	You're So Vain	Carly Simon	1798498920
+801	Chasing Pavements	Adele	1798499194
+800	Dreadlock Holiday	10cc	1798499415
+799	De Neus Umhoeg	Rowwen Hèze	1798499692
+798	Winter	Tori Amos	1798499996
+797	Lavender	Marillion	1798500351
+796	Flowers	Miley Cyrus	1798500586
+795	Duality	Slipknot	1798500797
+794	Don't Cry	Guns N' Roses	1798501064
+793	One Step Closer	Linkin Park	1798501364
+792	What's Up	4 Non Blondes	1798501535
+791	Easy Livin'	Uriah Heep	1798501797
+790	Children	Robert Miles	1798501966
+789	Iederene Hef Een Reden	Bökkers	1798502216
+788	I Want It All	Queen	1798502520
+787	One Of Us	ABBA	1798502769
+786	Glory Box	Portishead	1798503014
+785	Storm And Thunder	Earth & Fire	1798503239
+784	1999	Prince	1798503531
+783	Nao 't Zuuje	Lex Uiting	1798503755
+782	The Door	Teddy Swims	1798503968
+781	Russians	Sting	1798504188
+780	Come On Eileen (Albumversie)	Dexys Midnight Runners	1798504434
+779	Titanium	David Guetta & Sia	1798504698
+778	You Are	Dolly Parton	1798504942
+777	Orinoco Flow (Sail Away)	Enya	1798505190
+776	Through The Barricades	Spandau Ballet	1798505459
+775	Dat Heb Jij Gedaan	Meau	1798505789
+774	Learn To Fly	Foo Fighters	1798506120
+773	Easy On Me	Adele	1798506397
+772	Where The Wild Roses Grow	Nick Cave & Kylie Minogue	1798506657
+771	Tubular Bells (Part 1 Albumversie)	Mike Oldfield	1798506931
+770	How You Remind Me	Nickelback	1798508499
+769	Waterfront	Simple Minds	1798508757
+768	Der Weg	Herbert Grönemeyer	1798509086
+767	Where Is My Mind	Pixies	1798509380
+766	Such A Shame	Talk Talk	1798509720
+765	My Blood	DI-RECT	1798510003
+764	The Fool On The Hill	The Beatles	1798510240
+763	Tranen Gelachen	Guus Meeuwis	1798510436
+762	Can I Play With Madness	Iron Maiden	1798510652
+761	Without Me	Eminem	1798510880
+760	MacArthur Park	Donna Summer	1798511157
+759	I Don't Want To Miss A Thing (Albumversie)	Aerosmith	1798511409
+758	Come Together	The Beatles	1798511721
+757	It's My Life	Bon Jovi	1798511997
+756	Freedom! '90	George Michael	1798512236
+755	Leaving On A Jet Plane	John Denver	1798512530
+754	Little Black Submarines	The Black Keys	1798512766
+753	One Way Wind	The Cats	1798512986
+752	Ode To My Family	The Cranberries	1798513320
+751	Whatever You Want	Status Quo	1798513603
+750	Can't Stop	Red Hot Chili Peppers	1798513858
+749	Feel	Robbie Williams	1798514138
+748	Nikita	Elton John	1798514373
+747	Élan (Albumversie)	Nightwish	1798514633
+746	You Oughta Know	Alanis Morissette	1798514930
+745	In Nije Dei	De Kast	1798515191
+744	A Gentleman's Excuse Me	Fish	1798515501
+743	De Bestemming	Marco Borsato	1798515772
+742	Hells Bells	AC/DC	1798516053
+741	Penny Lane	The Beatles	1798516378
+740	What's Going On	Marvin Gaye	1798516572
+739	Hysteria	Muse	1798516920
+738	Ik Leef Niet Meer Voor Jou	Marco Borsato	1798517168
+737	Mutter	Rammstein	1798517404
+736	Uptown Funk	Mark Ronson ft. Bruno Mars	1798517648
+735	Believer	Imagine Dragons	1798517906
+734	Boevenpad	Bankzitters	1798518130
+733	Suzanne	Leonard Cohen	1798518270
+732	Una Mattina	Ludovico Einaudi	1798518518
+731	Song 2	Blur	1798518744
+730	Hey You	Pink Floyd	1798518887
+729	Thunder Road	Bruce Springsteen	1798519189
+728	Your Latest Trick	Dire Straits	1798519502
+727	Wonderful Tonight	Eric Clapton	1798519918
+726	Slow Dancing In A Burning Room	John Mayer	1798520162
+725	In My Life	The Beatles	1798520700
+724	Norwegian Wood (This Bird Has Flown)	The Beatles	1798520872
+723	De Verzoening	Frank Boeijen Groep	1798521022
+722	Papaoutai	Stromae	1798521340
+721	Hocus Pocus	Focus	1798521597
+720	Always (Albumversie)	Bon Jovi	1798521822
+719	Margherita	Marco Borsato	1798522191
+718	Wonderfull Days	Charly Lownoise & Mental Theo	1798522466
+717	I Walk The Line	Johnny Cash	1798522717
+716	I Will Always Love You	Whitney Houston	1798522902
+715	Lady Writer	Dire Straits	1798523199
+714	How My Heart Was Won	DI-RECT	1798523438
+713	Non, Je Ne Regrette Rien	Édith Piaf	1798523682
+712	State Of Independence	Donna Summer	1798524300
+711	Overcome	Live	1798524589
+710	Als Het Vuur Gedoofd Is	Acda en De Munnik	1798524868
+709	Michel	Anouk	1798525125
+708	Crazy Little Thing Called Love	Queen	1798525396
+707	Self Esteem	The Offspring	1798525572
+706	Zonder Jou	Paul de Leeuw & Simone Kleinsma	1798525851
+705	Like The Way I Do (Live)	Melissa Etheridge	1798526106
+704	What About Us	P!nk	1798526431
+703	Hoogtevrees	Bente	1798526689
+702	Engelbewaarder	Marco Schuitmaker	1798526923
+701	On Every Street	Dire Straits	1798527141
+700	You'll Never Walk Alone	Gerry & The Pacemakers	1798527900
+699	L.A. Woman	The Doors	1798528103
+698	Iron Man (Albumversie)	Black Sabbath	1798528621
+697	Like A Prayer	Madonna	1798529023
+696	Does Your Mother Know?	ABBA	1798529390
+695	De Waarheid	Marco Borsato	1798529622
+694	Drivers License	Olivia Rodrigo	1798529975
+693	Once Upon A Time In The West	Ennio Morricone	1798530263
+692	Tunnel Of Love (Albumversie)	Dire Straits	1798530532
+691	With A Little Help From My Friends	Joe Cocker	1798531500
+690	Radioactive	Imagine Dragons	1798531839
+689	Zij Maakt Het Verschil	De Poema's	1798532050
+688	Brown Eyed Girl	Van Morrison	1798532347
+687	Stressed Out	Twenty One Pilots	1798532557
+686	Knowing Me, Knowing You	ABBA	1798532782
+685	Rehab	Amy Winehouse	1798533050
+684	Numb/Encore	Linkin Park & Jay-Z	1798533285
+683	Arriving Somewhere But Not Here	Porcupine Tree	1798533519
+682	Folsom Prison Blues (Live)	Johnny Cash	1798534265
+681	De Overkant	Suzan & Freek & Snelle	1798534453
+680	The Man Who Can't Be Moved	The Script	1798535100
+679	Badlands	Bruce Springsteen	1798535365
+678	Halo Of Flies	Alice Cooper	1798535634
+677	Strange Machines (Albumversie)	The Gathering	1798536159
+676	Otherside	Red Hot Chili Peppers	1798536545
+675	Halt Mich	Herbert Grönemeyer	1798536826
+674	Shape Of My Heart	Sting	1798537062
+673	The Long And Winding Road	The Beatles	1798537360
+672	When Doves Cry (Albumversie)	Prince & The Revolution	1798537604
+671	Hald Mich 's Vas	Neet Oét Lottum	1798537981
+670	Firth Of Fifth	Genesis	1798538700
+669	Smooth Operator (Albumversie)	Sade	1798539316
+668	The Final Countdown	Europe	1798539650
+667	Tribute	Tenacious D	1798539937
+666	These Are The Days Of Our Lives	Queen	1798540214
+665	Us And Them (Albumversie)	Pink Floyd	1798540520
+664	China Girl	David Bowie	1798541006
+663	Harvest Moon	Neil Young	1798541308
+662	Limburg (Live)	Rowwen Hèze	1798541585
+661	Witch Doctor	De Staat	1798542300
+660	Somewhere I Belong	Linkin Park	1798542530
+659	Drops Of Jupiter (Tell Me)	Train	1798542766
+658	Die On This Hill	Sienna Spiro	1798543049
+657	Fantasy (Albumversie)	Earth, Wind & Fire	1798543287
+656	Immigrant Song	Led Zeppelin	1798543584
+655	Good Riddance (Time Of Your Life)	Green Day	1798543748
+654	Dreams	The Cranberries	1798543919
+653	Hier Kom Ik Weg	Daniël Lohues	1798544210
+652	Gold	Spandau Ballet	1798544441
+651	Hometown Glory (Albumversie)	Adele	1798544690
+650	Unwritten	Natasha Bedingfield	1798544984
+649	Noodgeval	Goldband	1798545211
+648	Empire State Of Mind	Jay-Z & Alicia Keys	1798545900
+647	Hey Brother	Avicii	1798546209
+646	What Was I Made For?	Billie Eilish	1798546494
+645	Slapeloze Nachten	The Opposites	1798546748
+644	Fields Of Gold	Eva Cassidy	1798547009
+643	Message In A Bottle	The Police	1798547247
+642	Don't Fear The Reaper (Albumversie)	Blue Öyster Cult	1798547508
+641	Albatross	Fleetwood Mac	1798547849
+640	Vampire	Olivia Rodrigo	1798548071
+639	Ik Zing	Zoë Livay & Snelle	1798548321
+638	The Boys Of Summer	Don Henley	1798548526
+637	She	Elvis Costello	1798548831
+636	New Year's Day	U2	1798549500
+635	I Will Wait	Mumford & Sons	1798549759
+634	Hee Joh Jip	Racoon	1798550060
+633	Faint	Linkin Park	1798550259
+632	Gaia	Valensia	1798550448
+631	Mag Het Licht Uit	De Dijk	1798550805
+630	Bad	Michael Jackson	1798551091
+629	Layla (Albumversie)	Derek & The Dominos	1798551365
+628	I Want To Break Free	Queen	1798551816
+627	Crazy Train	Ozzy Osbourne	1798552101
+626	Superstition	Stevie Wonder	1798552354
+625	Radio Ga Ga	Queen	1798553100
+624	Conquest Of Paradise	Vangelis	1798553409
+623	Changes	2Pac	1798553736
+622	A Kind Of Magic	Queen	1798554044
+621	Geef Mij Je Angst	Guus Meeuwis	1798554343
+620	You Shook Me All Night Long	AC/DC	1798554611
+619	Layla (Unplugged)	Eric Clapton	1798554862
+618	Slippery People (Live)	Talking Heads	1798555173
+617	The Cave	Mumford & Sons	1798555455
+616	Alive And Kicking	Simple Minds	1798555708
+615	This Is The Life	Amy MacDonald	1798556034
+614	Jigsaw Falling Into Place	Radiohead	1798556700
+613	Wild Horses	The Rolling Stones	1798556931
+612	Beautiful Things	Benson Boone	1798557278
+611	How Deep Is Your Love	Bee Gees	1798557458
+610	Private Dancer	Tina Turner	1798557703
+609	American Idiot	Green Day	1798557940
+608	Snow (Hey Oh)	Red Hot Chili Peppers	1798558116
+607	Born In The U.S.A.	Bruce Springsteen	1798558402
+606	Aan De Kust (Live)	BLØF	1798558687
+605	Laat Me/Vivre	Alderliefste & Ramses Shaffy & Liesbeth List	1798558915
+604	Waterdicht	Hannah Mae	1798559186
+603	Somebody That I Used To Know	Gotye ft. Kimbra	1798559361
+602	Lea	The Cats	1798559609
+601	Rosanna (Albumversie)	Toto	1798560300
+600	Rockin' In The Free World	Neil Young	1798560645
+599	Don't Stop	Fleetwood Mac	1798560940
+598	Tusk	Fleetwood Mac	1798561144
+597	Something	The Beatles	1798561358
+596	Atlas	Pommelien Thijs	1798561548
+595	So Easy (To Fall In Love)	Olivia Dean	1798561737
+594	Chan Chan	Buena Vista Social Club	1798561915
+593	Unfinished Sympathy	Massive Attack	1798562182
+592	Hoe Hou Ik Dit Vast	Bente & BLØF	1798562505
+591	L'enfer	Stromae	1798562736
+590	Colors	Black Pumas	1798562934
+589	Choosin' Texas	Ella Langley	1798563191
+588	Boys Don't Cry	The Cure	1798563900
+587	Sex On Fire	Kings Of Leon	1798564062
+586	Niemand	Suzan & Freek	1798564273
+585	Woman In Chains (Albumversie)	Tears For Fears	1798564510
+584	Love Will Tear Us Apart	Joy Division	1798564903
+583	Nightswimming	R.E.M.	1798565118
+582	De Vondeling Van Ameland	Boudewijn de Groot	1798565377
+581	Long Blond Animal	Golden Earring	1798565689
+580	Waterloo	ABBA	1798565914
+579	Hello	Adele	1798566089
+578	Easy Lover	Phil Collins & Philip Bailey	1798566349
+577	Make It A Memory	Krezip & Danny Vera	1798566583
+576	Ironic	Alanis Morissette	1798566793
+575	The Power Of Love	Frankie Goes To Hollywood	1798567500
+574	Holding Back The Years	Simply Red	1798567823
+573	Down Under	Men At Work	1798568077
+572	De Kapitein Deel II	Acda en De Munnik	1798568304
+571	Ordinary	Alex Warren	1798568487
+570	You'll Be In My Heart	Phil Collins	1798568672
+569	Baker Street (Albumversie)	Gerry Rafferty	1798568931
+568	Smoorverliefd	Doe Maar	1798569287
+567	Ik Wil Dansen	Froukje	1798569482
+566	No Woman No Cry (Live)	Bob Marley & The Wailers	1798569678
+565	Take Me Out	Franz Ferdinand	1798569927
+564	Time To Give	White Lies	1798570165
+563	Stick Season	Noah Kahan	1798571100
+562	Don't Dream It's Over	Crowded House	1798571288
+561	Kiss From A Rose	Seal	1798571526
+560	Under The Pressure (Albumversie)	The War On Drugs	1798571823
+559	Wrong	Novastar	1798572361
+558	Grijs	Jaap Reesema	1798572611
+557	The Trooper	Iron Maiden	1798572799
+556	Smokers Outside The Hospital Doors	Editors	1798573057
+555	The Best	Tina Turner	1798573306
+554	Toen Ik Je Zag	Hero	1798573565
+553	Trapped (Live)	Bruce Springsteen	1798573779
+552	Eleanor Rigby	The Beatles	1798574095
+551	All In Vain	DI-RECT	1798574700
+550	Joan Of Arc (Maid Of Orleans)	Orchestral Manoeuvres In The Dark	1798574951
+549	België	Het Goede Doel	1798575216
+548	Gangsta's Paradise	Coolio	1798575579
+547	Who'll Stop The Rain	Creedence Clearwater Revival	1798575835
+546	Happy New Year	ABBA	1798575997
+545	Never Tear Us Apart	INXS	1798576275
+544	Redemption Song	Bob Marley & The Wailers	1798576467
+543	I'd Do Anything For Love (But I Won't Do That)	Meat Loaf	1798576713
+542	Rocket Man	Elton John	1798577033
+541	Diamonds	The Boxer Rebellion	1798577328
+540	Major Tom (Völlig Losgelöst)	Peter Schilling	1798577584
+539	Wasted Years	Iron Maiden	1798578300
+538	Wake Me Up When September Ends	Green Day	1798578607
+537	Geef Mij Je Angst	André Hazes	1798578862
+536	Someone You Loved	Lewis Capaldi	1798579121
+535	Dog Days Are Over	Florence + The Machine	1798579301
+534	12 To 12	Sombr	1798579549
+533	Holiday In Spain	BLØF & Counting Crows	1798579784
+532	Both Sides Now	Joni Mitchell	1798580016
+531	Stayin' Alive	Bee Gees	1798580285
+530	Welcome To The Black Parade	My Chemical Romance	1798580514
+529	Driving Home For Christmas	Chris Rea	1798580792
+528	Seven Nation Army	The White Stripes	1798581025
+527	Roxanne	The Police	1798581256
+526	I Am...I Said	Neil Diamond	1798581900
+525	We Are The Champions	Queen	1798582118
+524	Year Of The Cat	Al Stewart	1798582303
+523	Back In Black	AC/DC	1798582583
+522	Human Nature	Michael Jackson	1798582838
+521	Teardrop	Massive Attack	1798583082
+520	Welcome To The Jungle	Guns N' Roses	1798583363
+519	Cloudbusting	Kate Bush	1798583633
+518	Feel Good Inc.	Gorillaz	1798583946
+517	Faith	George Michael	1798584171
+516	Birds Of A Feather	Billie Eilish	1798584361
+515	Blue Monday (Albumversie)	New Order	1798584575
+514	Starlight	Muse	1798585320
+513	Porcelain (Albumversie)	Moby	1798585582
+512	Narcotic	Liquido	1798585844
+511	No Surprises	Radiohead	1798586096
+510	Strong	London Grammar	1798586347
+509	Seventeen Going Under	Sam Fender	1798586612
+508	Ordinary World	Duran Duran	1798586866
+507	Groot Hart	De Dijk	1798587161
+506	Life On Mars	David Bowie	1798587379
+505	Me And Bobby McGee	Janis Joplin	1798587624
+504	A Day In The Life	The Beatles	1798587917
+503	'k Heb Je Lief	Paul de Leeuw	1798588246
+502	Psycho Killer	Talking Heads	1798588547
+501	I Will Follow (Live)	U2	1798588920
+500	La Bohème	Charles Aznavour	1798589192
+499	Window Of My Eyes	Cuby & The Blizzards	1798589475
+498	Breaking The Habit	Linkin Park	1798589726
+497	High Hopes	Pink Floyd	1798589966
+496	Stop Loving You	Toto	1798590424
+495	La Grange	ZZ Top	1798590738
+494	Het Werd Zomer	Rob de Nijs	1798591007
+493	Goud	Suzan & Freek	1798591299
+492	Sweet Dreams (Are Made Of This)	Eurythmics	1798591545
+491	Where Did You Sleep Last Night (Unplugged)	Nirvana	1798591796
+490	Harder Dan Ik Hebben Kan	BLØF	1798592146
+489	The Less I Know The Better	Tame Impala	1798592520
+488	Vienna	Ultravox	1798592775
+487	Little Lion Man	Mumford & Sons	1798593082
+486	In The Modern World	Fontaines D.C.	1798593369
+485	Born To Run	Bruce Springsteen	1798593671
+484	One More Light	Linkin Park	1798593981
+483	Thinking Of A Place (Albumversie)	The War On Drugs	1798594274
+482	Paradise	Coldplay	1798594984
+481	Just A Little Bit Of Peace In My Heart	Golden Earrings	1798595281
+480	I'm Not In Love (Albumversie)	10cc	1798595640
+479	Brother (Albumversie)	DI-RECT	1798596120
+478	Annie's Song	John Denver	1798596534
+477	Money (Albumversie)	Pink Floyd	1798596740
+476	Take Me Home, Country Roads	John Denver	1798597130
+475	Perfect	Ed Sheeran	1798597355
+474	Demons	Imagine Dragons	1798597647
+473	Rhiannon (Will You Ever Win)	Fleetwood Mac	1798597858
+472	Beautiful Day	U2	1798598142
+471	Rood	Marco Borsato	1798598424
+470	Set Fire To The Rain	Adele	1798598774
+469	Let Down	Radiohead	1798599044
+468	Thank You For The Music	ABBA	1798599376
+467	Sinds 1 Dag Of 2 (32 Jaar)	Doe Maar	1798599720
+466	A Different Corner	George Michael	1798599936
+465	Scar Tissue	Red Hot Chili Peppers	1798600186
+464	Respect	Aretha Franklin	1798600418
+463	Bad Guy	Billie Eilish	1798600573
+462	American Pie (Albumversie)	Don McLean	1798600783
+461	Ring Of Fire	Johnny Cash	1798601311
+460	Kom Terug	Spinvis	1798601478
+459	It's All Coming Back To Me Now	Céline Dion	1798601730
+458	Lover, You Should've Come Over	Jeff Buckley	1798602074
+457	Solsbury Hill	Peter Gabriel	1798602492
+456	Als Het Avond Is	Suzan & Freek	1798602764
+455	Friday I'm In Love	The Cure	1798602984
+454	Wake Me Up	Avicii ft. Aloe Blacc	1798603320
+453	Poison	Alice Cooper	1798603596
+452	Would	Alice In Chains	1798603890
+451	Formidable	Stromae	1798604125
+450	Freak On A Leash	Korn	1798604367
+449	We Will Rock You	Queen	1798604653
+448	Graceland (Albumversie)	Paul Simon	1798604802
+447	The End (Albumversie)	The Doors	1798605115
+446	Fairytale Of New York	The Pogues & Kirsty Maccoll	1798605848
+445	Ik Kan Het Niet Alleen	De Dijk	1798606151
+444	Still Loving You (Albumversie)	Scorpions	1798606418
+443	Vivo Per Lei	Andrea Bocelli & Giorgia	1798607100
+442	The Load Out / Stay (Albumversie)	Jackson Browne	1798607397
+441	Good Vibrations	The Beach Boys	1798607971
+440	Old Man	Neil Young	1798608224
+439	Blauw	The Scene	1798608464
+438	Pride (In The Name Of Love)	U2	1798608773
+437	De Echte Vent	Racoon	1798609038
+436	As It Was	Harry Styles	1798609308
+435	One Of These Nights	Eagles	1798609507
+434	Alles Geprobeerd (Albumversie)	Het Goede Doel	1798609832
+433	Lullaby	The Cure	1798610700
+432	The Whole Of The Moon (Albumversie)	The Waterboys	1798610986
+431	Ne Me Quitte Pas	Jacques Brel	1798611322
+430	I Feel Love	Donna Summer	1798611592
+429	The Fate Of Ophelia	Taylor Swift	1798611851
+428	Welterusten Mijnheer De President	Boudewijn de Groot	1798612111
+427	You Can't Always Get What You Want (Albumversie)	The Rolling Stones	1798612300
+426	Take Me To Church	Hozier	1798612785
+425	Ain't No Sunshine	Bill Withers	1798613061
+424	Take It Easy	Eagles	1798613217
+423	Verdronken Vlinder	Boudewijn de Groot	1798613459
+422	I'm Still Standing	Elton John	1798613637
+421	Here You Come Again	Dolly Parton	1798614300
+420	Heaven	Bryan Adams	1798614490
+419	Alone	Heart	1798614761
+418	Bad Moon Rising	Creedence Clearwater Revival	1798615007
+417	Estranged (Albumversie)	Guns N' Roses	1798615174
+416	Messy	Lola Young	1798615762
+415	Make You Feel My Love	Adele	1798615988
+414	Banger Hart	Rob de Nijs	1798616227
+413	So Incredible	Ilse DeLange	1798616510
+412	Het Het Nog Nooit Zo Donker West	Ede Staal	1798616715
+411	Mama (Albumversie)	Genesis	1798617008
+410	Liefs Uit Londen	BLØF	1798617900
+409	No More Tears (Albumversie)	Ozzy Osbourne	1798618193
+408	She	Charles Aznavour	1798618684
+407	Hold Me Now	Golden Earring	1798618892
+406	Even Flow	Pearl Jam	1798619165
+405	All Along The Watchtower	Jimi Hendrix	1798619512
+404	Tears In The Morning	The Beach Boys	1798619805
+403	Knocking On Heaven's Door	Guns N' Roses	1798620102
+402	Valerie	Mark Ronson ft. Amy Winehouse	1798620491
+401	Run	Snow Patrol	1798620761
+400	If I Can Dream	Elvis Presley	1798621500
+399	Sad But True	Metallica	1798621721
+398	When We Were Young	Adele	1798622081
+397	Levels	Avicii	1798622402
+396	Tragedy (Albumversie)	Bee Gees	1798622635
+395	Paranoid Android	Radiohead	1798622974
+394	Stan (Albumversie)	Eminem & Dido	1798623394
+393	The Number Of The Beast	Iron Maiden	1798623834
+392	Mamma Mia	ABBA	1798624160
+391	Oerend Hard	Normaal	1798624402
+390	Baba O'Riley (Albumversie)	The Who	1798625100
+389	Sad Man's Tongue	Volbeat	1798625430
+388	Fake Plastic Trees	Radiohead	1798625645
+387	Dirty Diana	Michael Jackson	1798625967
+386	A Horse With No Name	America	1798626278
+385	Hurricane (Albumversie)	Bob Dylan	1798626565
+384	Worn Down Piano	Mark & Clark Band	1798627110
+383	Romeo And Juliet	Dire Straits	1798627627
+382	There Is A Light That Never Goes Out	The Smiths	1798627975
+381	Why Tell Me Why	Anita Meyer	1798628700
+380	I Want To Know What Love Is	Foreigner	1798628949
+379	Sorry	Nothing But Thieves	1798629291
+378	White Rabbit	Jefferson Airplane	1798629543
+377	Treur Niet (Ode Aan Het Leven)	Diggy Dex ft. JW Roy	1798629728
+376	Through The Looking Glass	DI-RECT	1798629988
+375	I Was Made For Lovin' You	KISS	1798630254
+374	Heart Of Gold	Neil Young	1798630531
+373	Lose Control	Teddy Swims	1798630760
+372	De Vlieger	André Hazes	1798631006
+371	The Great Gig In The Sky	Pink Floyd	1798631277
+370	99 Luftballons	Nena	1798631588
+369	De Bom	Doe Maar	1798632300
+368	Hallelujah (Albumversie)	Jeff Buckley	1798632488
+367	Lithium	Nirvana	1798632925
+366	One Day Like This	Elbow	1798633209
+365	Don't Let The Sun Go Down On Me	George Michael & Elton John	1798633462
+364	Songbird	Fleetwood Mac	1798633836
+363	Englishman In New York	Sting	1798634064
+362	Eye In The Sky (Albumversie)	The Alan Parsons Project	1798634361
+361	Zing, Vecht, Huil, Bid, Lach, Werk En Bewonder	Ramses Shaffy	1798634664
+360	Atemlos Durch Die Nacht (Albumversie)	Helene Fischer	1798634924
+359	Jesus To A Child	George Michael	1798635170
+358	One	Mary J. Blige & U2	1798635900
+357	Still Got The Blues (Albumversie)	Gary Moore	1798636186
+356	Silent Lucidity	Queensrÿche	1798636584
+355	Don't Give Up	Peter Gabriel & Kate Bush	1798636957
+354	All Too Well (10 Minute Version)	Taylor Swift	1798637341
+353	They Don't Care About Us	Michael Jackson	1798637981
+352	Basket Case	Green Day	1798638261
+351	I Put A Spell On You	Creedence Clearwater Revival	1798638472
+350	No One Knows	Queens Of The Stone Age	1798638766
+349	Testament	Boudewijn de Groot	1798639500
+348	Barcelona	Freddie Mercury & Montserrat Caballé	1798639700
+347	Kryptonite	3 Doors Down	1798639974
+346	The Unforgiven (Albumversie)	Metallica	1798640218
+345	Une Belle Histoire	Michel Fugain	1798640614
+344	Skyfall	Adele	1798640817
+343	Against All Odds (Take A Look At Me Now)	Phil Collins	1798641061
+342	Plug In Baby	Muse	1798641266
+341	(I Can't Get No) Satisfaction	The Rolling Stones	1798641493
+340	Yesterday	The Beatles	1798641725
+339	Zij Gelooft In Mij (2004)	André Hazes	1798641855
+338	Dansen Aan Zee	BLØF	1798642102
+337	Run To The Hills	Iron Maiden	1798642385
+336	The Man Who Sold The World (Unplugged)	Nirvana	1798643100
+335	Uncharted	Kensington	1798643339
+334	Supermassive Black Hole	Muse	1798643601
+333	Exit Music (For A Film)	Radiohead	1798643834
+332	Dancing In The Dark	Bruce Springsteen	1798644123
+331	California Dreamin'	The Mamas & The Papas	1798644391
+330	Mijn Feyenoord	Lee Towers	1798644569
+329	Bat Out Of Hell (Albumversie)	Meat Loaf	1798644844
+328	Starman	David Bowie	1798645458
+327	Gimme Gimme Gimme	ABBA	1798645727
+326	Ren Lenny Ren	Acda en De Munnik	1798645985
+325	Zo Stil	BLØF	1798646700
+324	Black Hole Sun	Soundgarden	1798646941
+323	Always On My Mind	Elvis Presley	1798647215
+322	Going To The Run	Golden Earring	1798647429
+321	Paradise City (Albumversie)	Guns N' Roses	1798647671
+320	Whiskey In The Jar	Metallica	1798648082
+319	Do I Wanna Know?	Arctic Monkeys	1798648390
+318	Time In A Bottle	Jim Croce	1798648665
+317	Smalltown Boy	Bronski Beat	1798648816
+316	Chiquitita	ABBA	1798649047
+315	Kan Je Me Zien (Beste Zangers)	Bente	1798649372
+314	Op Fietse	Skik	1798649584
+313	Ghost Love Score (Live@Wacken 2013)	Nightwish	1798650300
+312	Haus Am See	Peter Fox	1798650940
+311	Smooth Criminal	Michael Jackson	1798651165
+310	Every Breath You Take	The Police	1798651434
+309	Zeg Me Dat Het Niet Zo Is	Frank Boeijen Groep	1798651701
+308	505	Arctic Monkeys	1798651867
+307	More Than A Feeling (Albumversie)	Boston	1798652130
+306	The Logical Song	Supertramp	1798652424
+305	Can't Help Falling In Love	Elvis Presley	1798652663
+304	September	Earth, Wind & Fire	1798652851
+303	Father Figure	George Michael	1798653079
+302	The Rose	Bette Midler	1798653900
+301	Livin' On A Prayer	Bon Jovi	1798654147
+300	Du	Peter Maffay	1798654424
+299	Hold The Line	Toto	1798654758
+298	Love You More	Racoon	1798655030
+297	Proud Mary	Ike & Tina Turner	1798655263
+296	Man I Need	Olivia Dean	1798655492
+295	Zeit	Rammstein	1798655710
+294	Ace Of Spades	Motorhead	1798656062
+293	Onderweg	Abel	1798656263
+292	Mother Earth	Within Temptation	1798656489
+291	My Hometown	Bruce Springsteen	1798656767
+290	Vincent	Don McLean	1798657500
+289	The Day Before You Came	ABBA	1798657739
+288	De Peel In Brand	Rowwen Hèze	1798658086
+287	Blinding Lights	The Weeknd	1798658278
+286	Deurdonderen (Live)	Normaal	1798658482
+285	Society	Eddie Vedder	1798658728
+284	Omarm	BLØF	1798658970
+283	Tougher Than The Rest	Bruce Springsteen	1798659227
+282	Saturday Night	Herman Brood & His Wild Romance	1798659502
+281	Eagle (Albumversie)	ABBA	1798659729
+280	God Is A DJ	Faithless	1798660081
+279	Everybody Hurts	R.E.M.	1798660301
+278	Sweet Caroline	Neil Diamond	1798661100
+277	Bed Of Roses (Albumversie)	Bon Jovi	1798661314
+276	Jeremy	Pearl Jam	1798661709
+275	Als Ze Er Niet Is	De Dijk	1798662030
+274	Cowboys And Angels (Albumversie)	George Michael	1798662238
+273	I Would Stay	Krezip	1798662676
+272	Rolling In The Deep	Adele	1798662910
+271	Sara (Albumversie)	Fleetwood Mac	1798663138
+270	Always Remember Us This Way	Lady Gaga	1798663531
+269	Zeg Maar Niets Meer	André Hazes	1798663742
+268	The Boxer (Albumversie)	Simon & Garfunkel	1798663913
+267	Papillon	Editors	1798664700
+266	Golden Brown	The Stranglers	1798664931
+265	Psycho (Albumversie)	Muse	1798665141
+264	I'm Gonna Be (500 Miles)	The Proclaimers	1798665466
+263	Is Dit Nou Later	Stef Bos	1798665679
+262	Take On Me	A-ha	1798665891
+261	Bring Me To Life	Evanescence	1798666118
+260	Iedereen Is Van De Wereld	The Scene	1798666352
+259	My Way	Frank Sinatra	1798666577
+258	My Boy	Elvis Presley	1798666850
+257	Leave The Light On	Beth Hart	1798667051
+256	Ice Queen (Albumversie)	Within Temptation	1798667294
+255	Dust In The Wind	Kansas	1798667612
+254	Boulevard Of Broken Dreams	Green Day	1798668300
+253	Overcome	Nothing But Thieves	1798668564
+252	Nobody's Wife	Anouk	1798668782
+251	Whole Lotta Love (Albumversie)	Led Zeppelin	1798668994
+250	Dansen Op De Vulkaan	De Dijk	1798669332
+249	Lopen Tot De Zon Komt	Acda en De Munnik	1798669572
+248	Perfect Day	Lou Reed	1798669784
+247	I'm On Fire	Bruce Springsteen	1798670016
+246	Let It Happen (Albumversie)	Tame Impala	1798670183
+245	She's Always A Woman	Billy Joel	1798670655
+244	Engel	Rammstein	1798670860
+243	Angel Of Death	Slayer	1798671129
+242	Lay All Your Love On Me	ABBA	1798671720
+241	Hallelujah	Leonard Cohen	1798672017
+240	Kayleigh (Albumversie)	Marillion	1798672309
+239	Smoke On The Water (Albumversie)	Deep Purple	1798672580
+238	Voila	Barbara Pravi	1798672949
+237	The Man With The Child In His Eyes	Kate Bush	1798673153
+236	Kashmir	Led Zeppelin	1798673340
+235	Karma Police	Radiohead	1798673876
+234	November	Rowwen Hèze	1798674167
+233	Tonight	Son Mieux	1798674490
+232	Amsterdam	Nothing But Thieves	1798674788
+231	Sorry	Kyteman	1798675051
+230	Tijd Verliezen	Racoon	1798675320
+229	Last Christmas	Wham!	1798675564
+228	She Sells Sanctuary	The Cult	1798675840
+227	Lightning Crashes	Live	1798676106
+226	In The Ghetto	Elvis Presley	1798676384
+225	Desperado	Eagles	1798676558
+224	Music	John Miles	1798676784
+223	Bad	U2	1798677148
+222	Three Little Birds	Bob Marley & The Wailers	1798677512
+221	Vienna	Billy Joel	1798677703
+220	Video Games	Lana Del Rey	1798677926
+219	Goodnight Saigon	Billy Joel	1798678180
+218	Everlong	Foo Fighters	1798678550
+217	My Immortal	Evanescence	1798678920
+216	Little Lies	Fleetwood Mac	1798679230
+215	Wicked Game	Chris Isaak	1798679484
+214	Fade To Black	Metallica	1798679767
+213	Bloed, Zweet En Tranen	André Hazes	1798680212
+212	Thriller (Albumversie)	Michael Jackson	1798680487
+211	Everybody Wants To Rule The World	Tears For Fears	1798680880
+210	Dochters	Marco Borsato	1798681157
+209	The Last Resort (Albumversie)	Eagles	1798681467
+208	Champagne Supernova (Albumversie)	Oasis	1798681952
+207	Terug In De Tijd	Yves Berendse	1798682520
+206	Jeanny	Falco	1798682723
+205	Niemand In De Stad	De Dijk	1798683094
+204	Oude Maasweg	The Amazing Stroopwafels	1798683403
+203	Wind Of Change	Scorpions	1798683604
+202	Killer Queen	Queen	1798683933
+201	Where The Streets Have No Name (Albumversie)	U2	1798684130
+200	Rainbow In The Sky	Paul Elstak	1798684484
+199	(Sittin' On) The Dock Of The Bay	Otis Redding	1798684714
+198	Don't You (Forget About Me)	Simple Minds	1798684882
+197	Tears In Heaven	Eric Clapton	1798685162
+196	Born Slippy	Underworld	1798685454
+195	Nights In White Satin	The Moody Blues	1798685734
+194	Kronenburg Park	Frank Boeijen Groep	1798686120
+193	Ruthless Queen	Kayak	1798686388
+192	Sterrenstof	De Jeugd Van Tegenwoordig	1798686697
+191	Man In The Mirror	Michael Jackson	1798686940
+190	Your Song	Elton John	1798687283
+189	Streets Of Philadelphia	Bruce Springsteen	1798687548
+188	Fragile	Sting	1798687770
+187	Gotta Catch 'Em All (Pokemon Theme Song)	Jason Paige	1798688026
+186	Come As You Are	Nirvana	1798688245
+185	Free Bird (Albumversie)	Lynyrd Skynyrd	1798688486
+184	Kleine Jongen	André Hazes	1798689068
+183	While My Guitar Gently Weeps	The Beatles	1798689315
+182	Numb	Linkin Park	1798689720
+181	Beat It	Michael Jackson	1798689938
+180	Where Is My Husband!	RAYE	1798690217
+179	Echoes (Albumversie)	Pink Floyd	1798690441
+178	The Pretender	Foo Fighters	1798691878
+177	Summer Of '69	Bryan Adams	1798692174
+176	Multicolor	Son Mieux	1798692418
+175	Dream On (Albumversie)	Aerosmith	1798692654
+174	Street Spirit (Fade Out)	Radiohead	1798692947
+173	Linger	The Cranberries	1798693500
+172	Suspicious Minds	Elvis Presley	1798693805
+171	The Unforgettable Fire	U2	1798694105
+170	Total Eclipse Of The Heart	Bonnie Tyler	1798694430
+169	Another 45 Miles (Naked)	Golden Earring	1798694732
+168	Foto Van Vroeger	Rob de Nijs	1798694984
+167	Fast Car	Tracy Chapman	1798695294
+166	Zoutelande	BLØF ft. Geike	1798695586
+165	Twilight Zone (Albumversie)	Golden Earring	1798695835
+164	Someone Like You	Adele	1798696334
+163	Fortunate Son	Creedence Clearwater Revival	1798697100
+162	Mag Ik Dan Bij Jou	Claudia de Breij	1798697267
+161	The House Of The Rising Sun	The Animals	1798697495
+160	Stil In Mij	Van Dik Hout	1798697794
+159	Fear Of The Dark (Live)	Iron Maiden	1798698067
+158	Californication	Red Hot Chili Peppers	1798698566
+157	Another Day In Paradise	Phil Collins	1798698923
+156	The Emptiness Machine	Linkin Park	1798699235
+155	Insomnia (Albumversie)	Faithless	1798699453
+154	Everywhere	Fleetwood Mac	1798700005
+153	A Sky Full Of Stars	Coldplay & Avicii	1798700700
+152	Nothing Compares 2 U	Sinéad O'Connor	1798701001
+151	Voor Haar	Frans Halsema	1798701346
+150	Earth Song	Michael Jackson	1798701553
+149	One	U2	1798701889
+148	Space Oddity (Albumversie)	David Bowie	1798702198
+147	Het Is Al Laat Toch	Racoon	1798702548
+146	Walk Of Life	Dire Straits	1798702787
+145	A Whiter Shade Of Pale	Procol Harum	1798703074
+144	Into My Arms	Nick Cave & The Bad Seeds	1798703345
+143	Here Comes The Sun	The Beatles	1798703634
+142	Angie	The Rolling Stones	1798704300
+141	Silver Springs	Fleetwood Mac	1798704587
+140	Fields Of Gold	Sting	1798704869
+139	9 To 5	Dolly Parton	1798705103
+138	Losing My Religion	R.E.M.	1798705283
+137	Laat Me	Ramses Shaffy	1798705567
+136	Hey Jude	The Beatles	1798705877
+135	Time	Pink Floyd	1798706323
+134	Riders On The Storm (Albumversie)	The Doors	1798706743
+133	Forever Young	Alphaville	1798707193
+132	Under Pressure	Queen & David Bowie	1798707900
+131	Door De Wind	Miss Montreal	1798708163
+130	Chop Suey!	System Of A Down	1798708362
+129	I Will Always Love You	Dolly Parton	1798708600
+128	Whole Lotta Rosie (Albumversie)	AC/DC	1798708807
+127	Sympathy For The Devil (Albumversie)	The Rolling Stones	1798709154
+126	Du Hast	Rammstein	1798709559
+125	Sorry	Kensington	1798709820
+124	Lichtje Branden	Suzan & Freek	1798710070
+123	Somewhere Only We Know	Keane	1798710268
+122	Highway To Hell	AC/DC	1798710531
+121	Dreams	Fleetwood Mac	1798710767
+120	I Still Haven't Found What I'm Looking For	U2	1798711500
+119	Die With A Smile	Lady Gaga & Bruno Mars	1798711821
+118	Troy	Sinéad O'Connor	1798712110
+117	When The Lady Smiles (Albumversie)	Golden Earring	1798712543
+116	Clocks	Coldplay	1798712921
+115	Paint It Black	The Rolling Stones	1798713212
+114	Another Brick In The Wall	Pink Floyd	1798713478
+113	Under The Bridge	Red Hot Chili Peppers	1798713735
+112	Pastorale	Liesbeth List & Ramses Shaffy	1798714048
+111	Gimme Shelter	The Rolling Stones	1798714347
+110	Sonne	Rammstein	1798715100
+109	Tennessee Whiskey	Chris Stapleton	1798715408
+108	Chasing Cars	Snow Patrol	1798715735
+107	Paranoid	Black Sabbath	1798716021
+106	Let It Be	The Beatles	1798716230
+105	Phantom Of The Opera	Floor Jansen & Henk Poort	1798716502
+104	The Scientist (Albumversie)	Coldplay	1798716787
+103	The Winner Takes It All	ABBA	1798717136
+102	Careless Whisper	George Michael	1798717469
+101	Private Investigations (Albumversie)	Dire Straits	1798717814
+100	Deutschland	Rammstein	1798718700
+99	Don't Stop Me Now	Queen	1798719008
+98	Wonderwall	Oasis	1798719269
+97	Sign Of The Times	Harry Styles	1798719578
+96	Have You Ever Seen The Rain	Creedence Clearwater Revival	1798719877
+95	Alive	Pearl Jam	1798720088
+94	Bridge Over Troubled Water	Simon & Garfunkel	1798720480
+93	Belfast Child	Simple Minds	1798720819
+92	Blackbird	The Beatles	1798721265
+91	Knights Of Cydonia (Albumversie)	Muse	1798721454
+90	Rein Me In	Sam Fender & Olivia Dean	1798722300
+89	Somebody To Love	Queen	1798722610
+88	Mr. Blue Sky	Electric Light Orchestra	1798722968
+87	Money For Nothing (Albumversie)	Dire Straits	1798723335
+86	Brabant	Guus Meeuwis	1798723906
+85	Somebody To Love (Live)	George Michael & Queen	1798724182
+84	Angels	Robbie Williams	1798724559
+83	Wuthering Heights	Kate Bush	1798724895
+82	Landslide	Fleetwood Mac	1798725226
+81	Iron Sky (Albumversie)	Paolo Nutini	1798725900
+80	Bitter Sweet Symphony (Albumversie)	The Verve	1798726307
+79	Don't Look Back In Anger	Oasis	1798726699
+78	Billie Jean	Michael Jackson	1798727024
+77	Running Up That Hill (Albumversie)	Kate Bush	1798727343
+76	Don't Stop Believin'	Journey	1798727657
+75	Lola Montez	Volbeat	1798727940
+74	Uprising	Muse	1798728241
+73	Het Regent Zonnestralen	Acda en De Munnik	1798728495
+72	The Show Must Go On	Queen	1798728756
+71	Islands In The Stream	Kenny Rogers & Dolly Parton	1798729500
+70	Another Love	Tom Odell	1798729776
+69	Hurt	Johnny Cash	1798730045
+68	Enjoy The Silence	Depeche Mode	1798730283
+67	With Or Without You	U2	1798730553
+66	Imagine	John Lennon	1798730878
+65	Papa	Stef Bos	1798731087
+64	Sunday Bloody Sunday	U2	1798731303
+63	Shallow	Lady Gaga & Bradley Cooper	1798731610
+62	Old And Wise	The Alan Parsons Project	1798731853
+61	The Sound Of Silence	Simon & Garfunkel	1798732173
+60	Back To Black	Amy Winehouse	1798732378
+59	Fool's Overture	Supertramp	1798733100
+58	School	Supertramp	1798733792
+57	Lose Yourself	Eminem	1798734164
+56	Flappie	Youp van 't Hek	1798734465
+55	Sweet Child O' Mine (Albumversie)	Guns N' Roses	1798734710
+54	Iris	The Goo Goo Dolls	1798735104
+53	Just Breathe	Pearl Jam	1798735360
+52	Who Wants To Live Forever	Queen	1798735614
+51	Zombie	The Cranberries	1798735967
+50	Killing In The Name	Rage Against The Machine	1798736700
+49	Dancing Queen	ABBA	1798737041
+48	Paradise By The Dashboard Light (Albumversie)	Meat Loaf	1798737303
+47	Yellow	Coldplay	1798737841
+46	Het Dorp	Wim Sonneveld	1798738141
+45	Viva La Vida	Coldplay	1798738366
+44	The River	Bruce Springsteen	1798738638
+43	Mr. Brightside	The Killers	1798738968
+42	Cold Little Heart (Albumversie)	Michael Kiwanuka	1798739223
+41	Enter Sandman	Metallica	1798740300
+40	Innuendo	Queen	1798740676
+39	Thunderstruck	AC/DC	1798741108
+38	Impossible (Orchestral Version Live at Abbey Road)	Nothing But Thieves	1798741445
+37	Master Of Puppets	Metallica	1798741738
+36	Over De Muur	Klein Orkest	1798742296
+35	In The End	Linkin Park	1798742551
+34	Creep	Radiohead	1798742810
+33	In The Air Tonight (Albumversie)	Phil Collins	1798743092
+32	Smells Like Teen Spirit	Nirvana	1798743900
+31	The Sound Of Silence	Disturbed	1798744225
+30	One (Albumversie)	Metallica	1798744517
+29	Go Your Own Way	Fleetwood Mac	1798745008
+28	Heroes (Albumversie)	David Bowie	1798745273
+27	God Only Knows	The Beach Boys	1798745683
+26	Africa (Albumversie)	Toto	1798745896
+25	Shine On You Crazy Diamond (Pts. 1-5)	Pink Floyd	1798746239
+24	Child In Time (Albumversie)	Deep Purple	1798747500
+23	Oceaan	Racoon	1798748127
+22	The Chain	Fleetwood Mac	1798748289
+21	A Forest (Albumversie)	The Cure	1798748564
+20	Radar Love (Albumversie)	Golden Earring	1798748929
+19	Love Of My Life	Queen	1798749318
+18	Soldier On	DI-RECT	1798749537
+17	Telegraph Road (Albumversie)	Dire Straits	1798749771
+16	Comfortably Numb (Albumversie)	Pink Floyd	1798751100
+15	November Rain	Guns N' Roses	1798751540
+14	Nothing Else Matters (Albumversie)	Metallica	1798752140
+13	Purple Rain (Albumversie)	Prince & The Revolution	1798752591
+12	Sultans Of Swing	Dire Straits	1798753174
+11	Brothers In Arms (Albumversie)	Dire Straits	1798753585
+10	Jolene	Dolly Parton	1798754058
+9	Wish You Were Here	Pink Floyd	1798754700
+8	Stairway To Heaven	Led Zeppelin	1798755022
+7	Roller Coaster	Danny Vera	1798755518
+6	Avond	Boudewijn de Groot	1798755799
+5	Black	Pearl Jam	1798756061
+4	Fix You	Coldplay	1798756413
+3	Hotel California	Eagles	1798756717
+2	Piano Man	Billy Joel	1798757119
+1	Bohemian Rhapsody	Queen	1798757463

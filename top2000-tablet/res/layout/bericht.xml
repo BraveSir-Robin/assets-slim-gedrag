@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:id="@+id/alles" android:padding="16dp" >
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" >
+<TextView android:id="@+id/kop" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#F2FFFFFF" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="1" android:layout_weight="1" />
+<ImageView android:id="@+id/ververs" android:layout_width="40dp" android:layout_height="32dp" android:padding="4dp" android:scaleType="fitEnd" android:src="@drawable/ververs" android:contentDescription="Vernieuwen"/>
+</LinearLayout>
+<TextView android:id="@+id/titel" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:ellipsize="end" android:includeFontPadding="false" android:maxLines="2" android:textStyle="bold" />
+<ImageView android:id="@+id/kunst" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:padding="10dp" android:scaleType="fitCenter" android:importantForAccessibility="no"/>
+</LinearLayout>
